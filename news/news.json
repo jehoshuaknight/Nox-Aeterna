@@ -14,6 +14,18 @@
    "links": []
   },
   {
+   "id": "bugs",
+   "category": "Fixes",
+   "date": "2027-01-01",
+   "version": "3.01.55",
+   "title": "Ten bugs from our testers",
+   "summary": "Dead lists, a window without a door and an army that would not go home.",
+   "banner": "",
+   "body": "## Windows\n- Research closes with a normal tap. Back and Escape close it too\n- Economy, Parliament and the arsenal have an X\n- Economic Spheres work for every country\n- The lists of civilizations scroll, search and select again\n- The screen no longer turns over while you play on a phone\n## Editor\n- Scenarios open after you made a new one\n- Back leaves the editor again\n## War\n- Wars that are over leave the list, and the planes go home. Old saves clean themselves up\n- Armies can be disbanded: press twice\n## Speed\n- Settings scroll more than three times faster\n- Planes fly evenly while the map stands still",
+   "featured": false,
+   "links": []
+  },
+  {
    "id": "updates",
    "category": "Updates",
    "date": "2027-01-01",
@@ -128,15 +140,13 @@
   },
   {
    "id": "phone",
-   "category": "Upcoming",
-   "date": "2026-12-31",
-   "version": "",
-   "title": "Android is next in line",
-   "summary": "The phone version still has the features of v3.01.27.",
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.01.55",
+   "title": "Android has caught up",
+   "summary": "The phone version now has everything the computer has.",
    "banner": "android.jpg",
-   "body": [
-    "The new research room, the 3D armies and this menu have not been carried over to Android yet. When they are, this bulletin will say so."
-   ],
+   "body": "## New on phones\n- The new menu, loading screen and research room\n- Soldiers, tanks and planes in 3D\n- The South African crisis and the four alliances\n- All fixes of 3.01.55\n## Help us\n- This is the first version of its kind on phones. Tell us your phone and what goes wrong",
    "featured": false,
    "links": []
   }
