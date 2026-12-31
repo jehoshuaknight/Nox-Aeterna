@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "articles": [
+  {
+   "id": "menu",
+   "category": "Updates",
+   "date": "2026-12-31",
+   "version": "3.01.53",
+   "title": "A new front page",
+   "summary": "The menu, the loading screen and the research room now belong together.",
+   "banner": "menu.jpg",
+   "body": "## Main menu\n- This page, with every release note, is part of the menu now\n- Continue Campaign starts your newest save with one press\n- One picture at a time, slowly changing, in place of the three large panels\n- The picture can stand still and the menu can run at 30 frames, for weaker phones and laptops\n## Loading screen\n- It shows the real step and the real province number\n- A folder with briefings and tips to read while you wait\n## Research room\n- Redrawn with frames and symbols from The New Order. Green is done, blue is open, red is closed\n- Moving arrows show what your laboratories are working on\n- What you finish glows when you open the room again\n- The mouse wheel moves the tree now, not the map behind it\n## Under the hood\n- The game no longer reads all sixteen menu pictures at the start\n- The earth is no longer painted behind the menu",
+   "featured": true,
+   "links": []
+  },
+  {
+   "id": "updates",
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.01.54",
+   "title": "Updates come to you",
+   "summary": "The menu now looks for new versions and news on GitHub.",
+   "banner": "",
+   "body": "## How it works\n- When a new version is out, the line at the bottom left says so\n- Press it to download. The file is checked before it can be used\n- Press again to agree. The new version starts the next time you open Play_Helios.bat\n- Nothing is downloaded or installed unless you press\n- Your old version stays in the folder\n## Test versions\n- Press \"Stable versions only\" to see test versions too\n## Offline\n- The game works without a connection and shows the last news it has",
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "research",
+   "category": "Mechanics",
+   "date": "2026-12-31",
+   "version": "3.01.52",
+   "title": "The laboratories open",
+   "summary": "Forty-four new research lines, three new pages and a panel that shows your own units in 3D.",
+   "banner": "research.jpg",
+   "body": [
+    "Research has a new room. The blueprints are the ones you know. On the right, a panel shows what the chosen box costs, how long it takes and what it does.",
+    "## New pages",
+    "- Support: engineers, field hospitals, signals, marines, mountain troops, paratroopers and more",
+    "- Electronics: computing, encryption, decryption, land radar, command and control",
+    "- Industry: excavation, mass production, construction, energy, nuclear power",
+    "## What they do",
+    "New lines raise attack, defence, income, research speed, fleet strength or landings, or they lower the cost of modern gear. Only boxes from 1962 on count, and each kind of bonus has a limit.",
+    "The computer's countries research them too. Old saves keep working."
+   ],
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "light",
+   "category": "Fixes",
+   "date": "2026-12-31",
+   "version": "3.01.52",
+   "title": "Matte steel, no more shine",
+   "summary": "Soldiers and vehicles no longer look like plastic, by day or by night.",
+   "banner": "units.jpg",
+   "body": [
+    "- Softer sun and darker undersides",
+    "- No bright highlights on uniforms",
+    "- Jets can fly for other countries at a front if they own fighters"
+   ],
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "squares",
+   "category": "Fixes",
+   "date": "2026-12-31",
+   "version": "3.01.52",
+   "title": "Black squares on phones",
+   "summary": "Some phones showed black squares with only city lights on the globe.",
+   "banner": "",
+   "body": [
+    "Some graphics drivers mix up the steps in which the ground is painted. Helios now tests this when it starts and paints the ground in one step where it has to. Phones always use the one-step way.",
+    "If you still see the squares, please send us the name of your phone."
+   ],
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "figures",
+   "category": "Updates",
+   "date": "2026-12-31",
+   "version": "3.01.51",
+   "title": "Real figures on the map",
+   "summary": "Armies stand on the ground, march, fight and throw shadows.",
+   "banner": "",
+   "body": [
+    "- Units are lit by the same sun as the land under them",
+    "- An army under orders marches to its goal",
+    "- The Next Turn button is always there",
+    "- Proxy wars no longer push the world into nuclear war by themselves",
+    "- The SS civil war only starts if Heydrich wins the succession"
+   ],
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "blocs",
+   "category": "Mechanics",
+   "date": "2026-12-27",
+   "version": "3.01.27",
+   "title": "Four alliances, four stories",
+   "summary": "Switch between the alliances on the globe and follow what each of them is up to.",
+   "banner": "alliances.jpg",
+   "body": [
+    "- One flag over all the land of an alliance",
+    "- A button to look at every other alliance",
+    "- The OFN and the Einheitspakt look to South Africa, the Sphere to its banks, Italy to its colonies",
+    "- A new Economy page in the Cold War window: who is rich, new deals, your deals"
+   ],
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "africa",
+   "category": "Mechanics",
+   "date": "2026-12-27",
+   "version": "3.01.27",
+   "title": "The South African crisis",
+   "summary": "Two alliances, three governors and one war that nobody will call a war.",
+   "banner": "stories.jpg",
+   "body": [
+    "Aid that arrives before the fighting starts is there on the first day. If you play Germany, you decide whether the three governors attack or wait."
+   ],
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "phone",
+   "category": "Upcoming",
+   "date": "2026-12-31",
+   "version": "",
+   "title": "Android is next in line",
+   "summary": "The phone version still has the features of v3.01.27.",
+   "banner": "android.jpg",
+   "body": [
+    "The new research room, the 3D armies and this menu have not been carried over to Android yet. When they are, this bulletin will say so."
+   ],
+   "featured": false,
+   "links": []
+  }
+ ]
+}
