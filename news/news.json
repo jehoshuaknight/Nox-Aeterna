@@ -14,6 +14,18 @@
    "links": []
   },
   {
+   "id": "reports",
+   "category": "Fixes",
+   "date": "2027-01-01",
+   "version": "3.01.56",
+   "title": "Your reports, answered",
+   "summary": "A locked map, a forced globe and a top bar that fell apart.",
+   "banner": "",
+   "body": "## Fixed\n- Opening a window over a map mode, such as Stability, no longer locks the game\n- Iberia, Spain and Portugal get their top bar back. The building list no longer lands in it\n- 2D stays 2D: a new game keeps the map you chose, and Map Display counts at once\n- Messages stand above the army bar, not on it\n## Phones\n- Exit Game really ends the game, so Window Style and UI Scale change when you open it again\n- Fewer \"not responding\" warnings: taps no longer wait while the game works\n- Missing flags are replaced from our own set\n## Quiet\n- No more turn timing and map mode numbers on the screen",
+   "featured": false,
+   "links": []
+  },
+  {
    "id": "bugs",
    "category": "Fixes",
    "date": "2027-01-01",
