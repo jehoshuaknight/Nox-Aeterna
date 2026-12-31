@@ -2,6 +2,8 @@
 
 Project Helios, a mod that brings Age of History II into 2.5D, by Blackwell Interactives.
 
+![Main menu](pictures/menu.jpg)
+
 ## Play
 
 1. Download the newest `ProjectHelios` jar and `Play_Helios.bat` from [Releases](https://github.com/jehoshuaknight/Nox-Aeterna/releases).
@@ -10,7 +12,9 @@ Project Helios, a mod that brings Age of History II into 2.5D, by Blackwell Inte
 
 From v3.01.54 on, the main menu tells you when a new version is out. Nothing is downloaded or installed unless you press.
 
-`news/` holds the articles shown in the menu under What's New.
+`news/` holds the articles of The Helios Dispatch, the newspaper in the main menu. [CHANGELOG.md](CHANGELOG.md) lists what changed.
+
+![Loading screen](pictures/loading.jpg)
 
 ## Credits
 

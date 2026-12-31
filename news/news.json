@@ -2,38 +2,27 @@
  "format": 1,
  "articles": [
   {
-   "id": "menu",
-   "category": "Updates",
-   "date": "2026-12-31",
-   "version": "3.01.53",
-   "title": "A new front page",
-   "summary": "The menu, the loading screen and the research room now belong together.",
-   "banner": "menu.jpg",
-   "body": "## Main menu\n- This page, with every release note, is part of the menu now\n- Continue Campaign starts your newest save with one press\n- One picture at a time, slowly changing, in place of the three large panels\n- The picture can stand still and the menu can run at 30 frames, for weaker phones and laptops\n## Loading screen\n- It shows the real step and the real province number\n- A folder with briefings and tips to read while you wait\n## Research room\n- Redrawn with frames and symbols from The New Order. Green is done, blue is open, red is closed\n- Moving arrows show what your laboratories are working on\n- What you finish glows when you open the room again\n- The mouse wheel moves the tree now, not the map behind it\n## Under the hood\n- The game no longer reads all sixteen menu pictures at the start\n- The earth is no longer painted behind the menu",
+   "id": "front57",
+   "links": [],
+   "body": "## Main menu\nThe side panel was removed. The entries stand in the shadow of the painting, in three groups, with the newest save at the top under the flag of its country. Every painting is hung so that its subject stands between the newspaper and the menu.\n## The Dispatch\nThis paper has a name, a masthead and its own typefaces. Lead stories get the full width and a photograph, short ones run in two columns. All pictures are taken in the game.\n## Loading screen\nOne painting, one line. The four marks on the line are the four parts of the work: setting up the map, reading the provinces, drawing them, and opening the scenarios. The numbers are the ones the loader keeps itself.\n## What stayed\nUpdates, Continue Campaign, all menu entries and your saves work as before. Moving picture, frame rate and test versions are now under Menu options at the bottom.",
+   "banner": "front57.jpg",
    "featured": true,
-   "links": []
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.01.57",
+   "title": "Main menu and loading screen redesigned",
+   "summary": "The side panel has been removed. The menu now stands in the painting itself, along a needle from the Helios emblem. The loading screen follows the sun from the first province to the last.",
+   "caption": "The new loading screen in the game."
   },
   {
    "id": "reports",
    "category": "Fixes",
    "date": "2027-01-01",
    "version": "3.01.56",
-   "title": "Your reports, answered",
-   "summary": "A locked map, a forced globe and a top bar that fell apart.",
+   "title": "Seven player reports fixed",
+   "summary": "The Stability map no longer locks the game, Iberia has its top bar back, and a new game keeps the map you chose.",
    "banner": "",
    "body": "## Fixed\n- Opening a window over a map mode, such as Stability, no longer locks the game\n- Iberia, Spain and Portugal get their top bar back. The building list no longer lands in it\n- 2D stays 2D: a new game keeps the map you chose, and Map Display counts at once\n- Messages stand above the army bar, not on it\n## Phones\n- Exit Game really ends the game, so Window Style and UI Scale change when you open it again\n- Fewer \"not responding\" warnings: taps no longer wait while the game works\n- Missing flags are replaced from our own set\n## Quiet\n- No more turn timing and map mode numbers on the screen",
-   "featured": false,
-   "links": []
-  },
-  {
-   "id": "bugs",
-   "category": "Fixes",
-   "date": "2027-01-01",
-   "version": "3.01.55",
-   "title": "Ten bugs from our testers",
-   "summary": "Dead lists, a window without a door and an army that would not go home.",
-   "banner": "",
-   "body": "## Windows\n- Research closes with a normal tap. Back and Escape close it too\n- Economy, Parliament and the arsenal have an X\n- Economic Spheres work for every country\n- The lists of civilizations scroll, search and select again\n- The screen no longer turns over while you play on a phone\n## Editor\n- Scenarios open after you made a new one\n- Back leaves the editor again\n## War\n- Wars that are over leave the list, and the planes go home. Old saves clean themselves up\n- Armies can be disbanded: press twice\n## Speed\n- Settings scroll more than three times faster\n- Planes fly evenly while the map stands still",
    "featured": false,
    "links": []
   },
@@ -42,10 +31,50 @@
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.01.54",
-   "title": "Updates come to you",
-   "summary": "The menu now looks for new versions and news on GitHub.",
+   "title": "Automatic updates from GitHub",
+   "summary": "The menu checks for new versions. After you agree, the download is checked and installed at the next start.",
    "banner": "",
    "body": "## How it works\n- When a new version is out, the line at the bottom left says so\n- Press it to download. The file is checked before it can be used\n- Press again to agree. The new version starts the next time you open Play_Helios.bat\n- Nothing is downloaded or installed unless you press\n- Your old version stays in the folder\n## Test versions\n- Press \"Stable versions only\" to see test versions too\n## Offline\n- The game works without a connection and shows the last news it has",
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "bugs",
+   "category": "Fixes",
+   "date": "2027-01-01",
+   "version": "3.01.55",
+   "title": "Ten tester reports fixed",
+   "summary": "Lists scroll again, Economy and Parliament can be closed, and finished wars leave the list.",
+   "banner": "",
+   "body": "## Windows\n- Research closes with a normal tap. Back and Escape close it too\n- Economy, Parliament and the arsenal have an X\n- Economic Spheres work for every country\n- The lists of civilizations scroll, search and select again\n- The screen no longer turns over while you play on a phone\n## Editor\n- Scenarios open after you made a new one\n- Back leaves the editor again\n## War\n- Wars that are over leave the list, and the planes go home. Old saves clean themselves up\n- Armies can be disbanded: press twice\n## Speed\n- Settings scroll more than three times faster\n- Planes fly evenly while the map stands still",
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "phone",
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.01.55",
+   "title": "Android version brought up to date",
+   "summary": "Phones receive everything published since version 3.01.27.",
+   "banner": "",
+   "body": "## New on phones\n- The new menu, loading screen and research room\n- Soldiers, tanks and planes in 3D\n- The South African crisis and the four alliances\n- All fixes of 3.01.55\n## Help us\n- This is the first version of its kind on phones. Tell us your phone and what goes wrong",
+   "featured": false,
+   "links": []
+  },
+  {
+   "id": "light",
+   "category": "Fixes",
+   "date": "2026-12-31",
+   "version": "3.01.52",
+   "title": "Lighting of map units corrected",
+   "summary": "Metal on soldiers and vehicles no longer shines. The light now follows the time of day on the map.",
+   "banner": "units57.jpg",
+   "body": [
+    "- Softer sun and darker undersides",
+    "- No bright highlights on uniforms",
+    "- Jets can fly for other countries at a front if they own fighters"
+   ],
    "featured": false,
    "links": []
   },
@@ -54,9 +83,9 @@
    "category": "Mechanics",
    "date": "2026-12-31",
    "version": "3.01.52",
-   "title": "The laboratories open",
-   "summary": "Forty-four new research lines, three new pages and a panel that shows your own units in 3D.",
-   "banner": "research.jpg",
+   "title": "Research tree: 44 technologies added",
+   "summary": "Three new pages for infantry equipment, support and industry. The panel beside the tree shows your own units.",
+   "banner": "research57.jpg",
    "body": [
     "Research has a new room. The blueprints are the ones you know. On the right, a panel shows what the chosen box costs, how long it takes and what it does.",
     "## New pages",
@@ -71,27 +100,11 @@
    "links": []
   },
   {
-   "id": "light",
-   "category": "Fixes",
-   "date": "2026-12-31",
-   "version": "3.01.52",
-   "title": "Matte steel, no more shine",
-   "summary": "Soldiers and vehicles no longer look like plastic, by day or by night.",
-   "banner": "units.jpg",
-   "body": [
-    "- Softer sun and darker undersides",
-    "- No bright highlights on uniforms",
-    "- Jets can fly for other countries at a front if they own fighters"
-   ],
-   "featured": false,
-   "links": []
-  },
-  {
    "id": "squares",
    "category": "Fixes",
    "date": "2026-12-31",
    "version": "3.01.52",
-   "title": "Black squares on phones",
+   "title": "Black squares on phones removed",
    "summary": "Some phones showed black squares with only city lights on the globe.",
    "banner": "",
    "body": [
@@ -102,12 +115,24 @@
    "links": []
   },
   {
+   "id": "menu",
+   "category": "Updates",
+   "date": "2026-12-31",
+   "version": "3.01.53",
+   "title": "First new main menu and research room",
+   "summary": "The three large panels were replaced by a painting and this newspaper. The research room was redrawn with frames from The New Order.",
+   "banner": "",
+   "body": "## Main menu\n- This page, with every release note, is part of the menu now\n- Continue Campaign starts your newest save with one press\n- One picture at a time, slowly changing, in place of the three large panels\n- The picture can stand still and the menu can run at 30 frames, for weaker phones and laptops\n## Loading screen\n- It shows the real step and the real province number\n- A folder with briefings and tips to read while you wait\n## Research room\n- Redrawn with frames and symbols from The New Order. Green is done, blue is open, red is closed\n- Moving arrows show what your laboratories are working on\n- What you finish glows when you open the room again\n- The mouse wheel moves the tree now, not the map behind it\n## Under the hood\n- The game no longer reads all sixteen menu pictures at the start\n- The earth is no longer painted behind the menu",
+   "featured": false,
+   "links": []
+  },
+  {
    "id": "figures",
    "category": "Updates",
    "date": "2026-12-31",
    "version": "3.01.51",
-   "title": "Real figures on the map",
-   "summary": "Armies stand on the ground, march, fight and throw shadows.",
+   "title": "3D units on the campaign map",
+   "summary": "Infantry, armour and aircraft stand on the map as models when you come close.",
    "banner": "",
    "body": [
     "- Units are lit by the same sun as the land under them",
@@ -124,9 +149,9 @@
    "category": "Mechanics",
    "date": "2026-12-27",
    "version": "3.01.27",
-   "title": "Four alliances, four stories",
-   "summary": "Switch between the alliances on the globe and follow what each of them is up to.",
-   "banner": "alliances.jpg",
+   "title": "Four alliances with their own rooms",
+   "summary": "The Einheitspakt, the OFN, the Co-Prosperity Sphere and the Triumvirate each have a globe, members and decisions.",
+   "banner": "alliances57.jpg",
    "body": [
     "- One flag over all the land of an alliance",
     "- A button to look at every other alliance",
@@ -141,24 +166,12 @@
    "category": "Mechanics",
    "date": "2026-12-27",
    "version": "3.01.27",
-   "title": "The South African crisis",
-   "summary": "Two alliances, three governors and one war that nobody will call a war.",
-   "banner": "stories.jpg",
+   "title": "South African crisis",
+   "summary": "The war comes without warning. Two uprisings can follow, and both blocs may send help.",
+   "banner": "",
    "body": [
     "Aid that arrives before the fighting starts is there on the first day. If you play Germany, you decide whether the three governors attack or wait."
    ],
-   "featured": false,
-   "links": []
-  },
-  {
-   "id": "phone",
-   "category": "Updates",
-   "date": "2027-01-01",
-   "version": "3.01.55",
-   "title": "Android has caught up",
-   "summary": "The phone version now has everything the computer has.",
-   "banner": "android.jpg",
-   "body": "## New on phones\n- The new menu, loading screen and research room\n- Soldiers, tanks and planes in 3D\n- The South African crisis and the four alliances\n- All fixes of 3.01.55\n## Help us\n- This is the first version of its kind on phones. Tell us your phone and what goes wrong",
    "featured": false,
    "links": []
   }

@@ -1,0 +1,107 @@
+# Changelog
+
+## v3.01.57, 1 January 2027
+
+```
+Main menu, newspaper and loading screen redesigned
+
+MAIN MENU
+- The side panel is gone. The entries stand in the shadow of the painting, along a brass needle from the
+  Helios emblem. Its star moves to the entry you point at.
+- Three groups instead of one list. Continue Campaign is the largest, with the flag, country and date of the newest save.
+- Ten new symbols, cut like the letters of the logo.
+- Seven paintings, each placed so its subject stands between the newspaper and the menu.
+- Moving picture, frame rate and test versions are under "Menu options" at the bottom.
+
+THE HELIOS DISPATCH
+- The newspaper has a name, a masthead with the emblem's sun, an issue number and its own period typefaces.
+- The lead story runs across the page with a photograph. Smaller news runs in two columns.
+- Photographs are screenshots from the game, printed in fine dots. All headlines were rewritten.
+
+LOADING SCREEN
+- One painting. The sun travels along a line across the screen: that is the progress.
+- The four marks are the four parts of the work. The numbers come from the loader itself.
+
+UNCHANGED
+- Updates, Continue Campaign, all ten menu entries, saves.
+```
+
+## v3.01.56, 1 January 2027
+
+```
+The players' reports of 31 December: why they happened, and what changed
+
+1  SOFTLOCK WITH THE PROVINCE STABILITY MAP (Serrano, Chile, video)
+   Why: with a map mode that has a list on the left (stability, population ...), a Helios window such as
+   Cold War or Research opened but was never drawn. An open window hides the side buttons, the army bar and
+   Next Turn and takes every tap, so nothing worked. Only Nuclear Plan is drawn by a different part of the game.
+   Now: an open window is always drawn, and its X works.
+2  EMPTY TOP BAR, BUILDING LIST OVER THE MAP ("Uh, what", Spain, and the Portugal screenshot)
+   Why: the rows Bunker, Hospital, ABM Site ... were also added to the main panel when the game believed you
+   were building in province 0. It believes that at every start, and province 0 lies in Iberia. So Iberia,
+   Spain and Portugal always got it. The panel became too tall, could be scrolled, and the icons slid away.
+   Now: those rows only go into the building list.
+3  3D MAP FORCED ON (55623, mobile)
+   Why: every new game switched to the globe and saved that over your setting. Map Display also only
+   counted after a second button further down.
+   Now: a new game keeps your map, and Map Display counts when you leave the settings.
+4  "NOT RESPONDING" (55623, mobile)
+   Why: the game does long work inside a tap, for example PLAY. The next tap had to wait for it on Android's
+   own thread. After 5 seconds Android shows that message.
+   Now: taps no longer wait. Loading takes as long as before.
+5  NO WAY BACK FROM THE VANILLA UI, UI SCALE DEAD (Max, mobile)
+   Why: both need a restart, but Android keeps a closed game in memory with its old settings.
+   Now: Exit Game really ends it. Change the setting, press Exit Game, open the game again.
+6  MESSAGES OVER THE ARMY BAR ("Wrong layering")
+   Now: they stand above the bar. Disbanding an army was fixed in v3.01.55.
+7  "?" INSTEAD OF A FLAG (Portugal screenshot)
+   Most likely: the flag pictures are missing in that APK. They load correctly here.
+   Now: the Android version brings 1,553 spare flags and uses one when the APK has none.
+
+ALSO
+- The turn timing and "Map mode 9: 4875 provinces recoloured" no longer appear on the screen.
+```
+
+## v3.01.55, 1 January 2027
+
+```
+Ten bugs from the testers: why they happened, and what changed
+
+1  RESEARCH WOULD NOT CLOSE
+   Why: a finger that slipped by about a millimetre counted as dragging the sheet, so the tap was ignored.
+   Now: phones allow a normal finger. Back (Escape on a computer) closes it too.
+2  WARS THAT NEVER ENDED
+   Why: only a signed treaty took a war off the list. White peace and collapse did not.
+   The reports, planes and bombs read that list.
+   Now: finished wars are removed every turn, and pending treaties stay correct. Old saves clean themselves up.
+3  SCENARIO EDITOR
+   Why: "Create new" empties the list of countries. The game then searched for a random country
+   without end and gave up silently. That also blocked Back.
+   Now: the search ends. Scenarios open, and Back leaves the editor.
+4  SELECT / ADD CIVILIZATION DEAD
+   Why: the page's frame covers the whole screen and swallowed every tap meant for the list under it.
+   Now: taps reach the list. Scrolling, letters and selecting work, also for vassals.
+5  SETTINGS STUTTER
+   Why: the whole 3D globe was painted again behind the page in every frame.
+   Now: it is painted once and shown as a picture until you press something.
+6  PLANES STUTTER ON A STILL MAP
+   Why: with a still map some frames painted the ground and others left it out, and fast phones
+   sometimes did not ask for the next frame.
+   Now: every frame takes the same path while something moves.
+7  ARMIES COULD NOT BE DISBANDED
+   Why: a minus where a plus belonged, so the second tap never counted. The question also
+   appeared behind the window.
+   Now: the button itself says "Tap again to disband", for 6 seconds.
+8  ECONOMY HAD NO CLOSE BUTTON
+   Now: Economy, Parliament and the nuclear arsenal have an X.
+9  ECONOMIC SPHERES DID NOTHING
+   Why: the look of a button was also used as the rule "OFN members only", and all sphere buttons
+   had that look.
+   Now: every country can use them.
+10 LAYOUT BROKE WHEN THE PHONE WAS TURNED
+   Why: the layout is measured once, at the start.
+   Now: the screen stays the way it was when the game started.
+
+ANDROID
+- New phone version with everything from v3.01.28 to v3.01.55. Install steps are in the zip.
+```
