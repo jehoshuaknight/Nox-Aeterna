@@ -14,6 +14,10 @@ From v3.01.54 on, the main menu tells you when a new version is out. Nothing is 
 
 `news/` holds the articles of The Helios Dispatch, the newspaper in the main menu. [CHANGELOG.md](CHANGELOG.md) lists what changed.
 
+![Choosing a country](pictures/country.jpg)
+
+![Scenarios](pictures/scenarios.jpg)
+
 ![Loading screen](pictures/loading.jpg)
 
 ## Credits

@@ -1,5 +1,38 @@
 # Changelog
 
+## v3.01.58, 1 January 2027
+
+```
+Country selection, scenarios and Games screen redesigned
+
+COUNTRY SELECTION
+- A wall of flags in six groups: OFN, Einheitspakt, Russia, Co-Prosperity Sphere, Triumvirate, non-aligned.
+  Press a flag or a country on the map, and the map turns there.
+- The file on the right shows leader and portrait, government, ideology, ruling party, elections, alliance, overlord,
+  capital, population, economy, technology, stability, world rank, allies, subjects and enemies.
+- Three more pages: History, People, Campaign (special mechanics and problems).
+- 50 countries of Brave New World have written pages. A red mark on the flag shows which.
+- Difficulty, DEFCON, players and Play are always visible at the bottom.
+
+SCENARIOS
+- All scenarios on one sheet: date, number of countries, blocs, crises, background. Nothing loads until you press Open.
+
+GAMES SCREEN
+- No more boxes. The list stands along the needle beside the turning globe.
+- Load Game, Select Map, Options, Map Modes and Random Game have the same look.
+
+FIXED
+- A loaded game opened over the north pole. It now opens over your capital.
+- Names of countries behind a panel no longer appear on top of it.
+
+NOT SHOWN, BECAUSE THE SCENARIO HAS NO DATA FOR IT
+- Military strength: armies are empty until a campaign starts. The world rank is shown instead.
+- Elections, where no date is known.
+
+UNCHANGED
+- Saves, updates, both flat maps, the globe, scenario editor.
+```
+
 ## v3.01.57, 1 January 2027
 
 ```

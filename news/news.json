@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "select58",
+   "links": [],
+   "body": "## Choosing a country\nPress a flag on the wall or a country on the globe, and the globe turns there. The file on the right shows the leader, the government and the figures of the scenario. Three more pages hold its history, the people who matter and what is special about playing it.\n## Fifty written histories\nFifty countries in Brave New World have their own history, people and problems. A red mark on the flag shows which. Every other country still has its real figures.\n## Scenarios\nAll scenarios are on one sheet with their date, their blocs and their background. Reading about one does not load it. Open it when you are sure.\n## Games screen\nThe boxes are gone. The list stands along the needle, next to the turning globe.\n## What is missing\nArmies are empty until a campaign starts, so no military strength is shown. The world rank is shown instead.",
+   "banner": "select58.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.01.58",
+   "title": "Fifty countries, fifty histories",
+   "summary": "Choosing a country now opens its file: leader, government, history, people and what is special about playing it. The flags of the blocs hang on one wall, and the globe turns to the one you press.",
+   "caption": "The new country selection."
+  },
+  {
    "id": "front57",
    "links": [],
    "body": "## Main menu\nThe side panel was removed. The entries stand in the shadow of the painting, in three groups, with the newest save at the top under the flag of its country. Every painting is hung so that its subject stands between the newspaper and the menu.\n## The Dispatch\nThis paper has a name, a masthead and its own typefaces. Lead stories get the full width and a photograph, short ones run in two columns. All pictures are taken in the game.\n## Loading screen\nOne painting, one line. The four marks on the line are the four parts of the work: setting up the map, reading the provinces, drawing them, and opening the scenarios. The numbers are the ones the loader keeps itself.\n## What stayed\nUpdates, Continue Campaign, all menu entries and your saves work as before. Moving picture, frame rate and test versions are now under Menu options at the bottom.",
    "banner": "front57.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.01.57",
