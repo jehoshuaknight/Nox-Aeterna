@@ -1,5 +1,17 @@
 # Changelog
 
+## v3.03.05, 2 January 2027
+
+```
+PHONES
+- ALL and ALIGNMENT: the land of an alliance should no longer turn black. Flags
+  are put on the globe in a different way, and made again after you return.
+- Leaving the game and coming back: the world is not squeezed into an upright
+  screen any more. The screen stays dark until the phone has turned.
+
+Saves keep working.
+```
+
 ## v3.03.04, 2 January 2027
 
 ```

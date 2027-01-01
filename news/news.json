@@ -2,6 +2,18 @@
  "format": 1,
  "articles": [
   {
+   "id": "dark75",
+   "links": [],
+   "banner": "",
+   "featured": false,
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "version": "3.03.05",
+   "title": "Black continents, and a world on its side",
+   "summary": "Open all alliances on a phone, and America went dark. Leave the game for a second, and the globe came back standing on end. Both are repaired.",
+   "body": "## Lights on over America\nThe flags of the alliances lie over their land on one large sheet. Our best lead: on some phones, adding the flag of a small alliance spoiled the whole sheet, and everything under it turned black. New flags now take a safer road, and the sheet is made afresh whenever you return to the game.\n## A moment of patience\nWhen you come back to the game, Android holds it upright for a moment before it turns. The game tried to squeeze the whole world into that moment. It now waits in the dark until the phone is ready."
+  },
+  {
    "id": "hunters74",
    "links": [],
    "banner": "hunters74.jpg",
