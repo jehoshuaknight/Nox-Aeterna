@@ -1,5 +1,31 @@
 # Changelog
 
+## v3.03.04, 2 January 2027
+
+```
+FIXED, AND WHO REPORTED IT
+- Mnm11: tapping a province shows its panel again (Move, Mobilize, More), also
+  while the army bar is open. ARMIES SHOW + opens the bar again.
+- Dark_Messiah, DARKSTALIN: one error in the 3D globe no longer leaves you on
+  the flat map. The globe comes back by itself. If it keeps failing, the screen
+  says why.
+- DARKSTALIN: phones show the portraits of the German contenders and of the
+  Reichskommissare.
+- Serrano: on phones, new leaders, generals, agents and astronauts appear in
+  the editor's lists. The pages say which of them you are making.
+- Keiisar: long country names are no longer cut off in the province panel, the
+  sign on Mobilize does not cover the word, Reinforce All ends with its row.
+- ?????????: the first page of the country lists is no longer full of nameless
+  countries.
+
+THE HELIOS DISPATCH
+- Every article is rewritten: real headlines, leads and full paragraphs.
+- The players who reported a bug are named in the article about its fix.
+- New page: the roll of the seventeen bug hunters.
+
+Saves keep working.
+```
+
 ## v3.03.03, 1 January 2027
 
 ```
