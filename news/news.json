@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "steel64",
+   "links": [],
+   "body": "## Steel and cloth\nGaps and joints on tanks are darker, and their edges are worn to bare metal. Uniforms show their folds.\n## Proportions\nSoldiers are a third smaller beside tanks and lorries.\n## Lighter from far away\nFigures that are small on the screen need fewer triangles. The models are the same.",
+   "banner": "steel64.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.02.04",
+   "title": "Steel looks like steel",
+   "summary": "Tanks have worn edges and dark joints, and soldiers are in proportion beside them.",
+   "caption": "Armoured divisions around Germania."
+  },
+  {
    "id": "real60",
    "links": [],
    "body": "## Conquests\nOn phones a conquered province stayed in its old colour until you zoomed in and out. The map is painted in squares, and those squares waited for their turn far too long. Now they are painted as soon as a province changes hands. The bright cover from the last version is gone, and occupied land has its old stripes again.\n## Units\nOn phones tanks and soldiers were only faint shadows while the map stood still. They are solid now. A tank has one size in the world. It gets larger when you come closer and smaller when you go away. Men stand upright, vehicles lie on the slope of the ground, and hills hide what stands behind them.\n## From far away\nWhere units are too small to see, their counters stay. Divisions that are close together share one counter.\n## Graphics\nLow and Medium now paint the land smaller than the screen. Names, counters and units stay in full size.",
    "banner": "real60.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.02.00",

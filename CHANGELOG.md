@@ -1,5 +1,21 @@
 # Changelog
 
+## v3.02.04, 1 January 2027
+
+```
+Engine V3, second stage: units that look like equipment
+
+- Soldiers are a third smaller beside tanks and lorries. They are still a little larger than life, or you could not
+  see them.
+- Painted steel has depth now: gaps and joints are darker, edges are worn to bare metal. Cloth shows its folds.
+  Same models, same pictures.
+- Figures that are small on the screen, and all shadows, use a lighter list of triangles of the same model.
+  In the test scene 28% fewer triangles for the figures.
+
+KNOWN
+- Political colours are still part of the painted ground. Instancing and texture atlases are not in.
+```
+
 ## v3.02.03, 1 January 2027
 
 ```
