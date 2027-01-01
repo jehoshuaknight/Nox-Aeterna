@@ -1,5 +1,20 @@
 # Changelog
 
+## v3.02.03, 1 January 2027
+
+```
+Updates inside the game on phones
+
+- Phones download an update in the menu, with the same line as on a computer. The game checks the file, puts it into a
+  copy of its own APK and hands that to Android, which asks once. Saves stay.
+- The APK needs two lines in AndroidManifest.xml and Android's public test key (MT Manager's usual one). INSTALL.txt
+  tells how. An APK without them opens the download page, as before.
+- Phones look for the Android zip of a release, no longer for the jar.
+
+KNOWN
+- The installation itself has not run on a real phone yet. Keep a copy of your APK and your saves.
+```
+
 ## v3.02.02, 1 January 2027
 
 ```

@@ -17,14 +17,14 @@
   {
    "id": "net61",
    "links": [],
-   "body": "## The cause\nOn phones the game said that the system blocks the connection. Helios is put into your own APK, and an APK may only go online when its AndroidManifest.xml asks for it. Many copies do not ask.\n## The cure\nAdd one line to AndroidManifest.xml. INSTALL.txt in the Android pack has it, step 3. Without that line the game now says so, and a tap opens the download page in your browser.\n## Questions\nThe yes-or-no questions of the menu lost their box. Links open at once, without a question first.",
+   "body": "## How it works\nThe menu downloads the update, checks it and puts it into a copy of your own APK. Android asks once.\n## What the APK needs\nTwo lines in AndroidManifest.xml and the right key. INSTALL.txt in the Android pack tells how. Without them the menu opens the download page.",
    "banner": "android.jpg",
    "featured": false,
    "category": "Fixes",
    "date": "2027-01-01",
-   "version": "3.02.02",
-   "title": "Updates on phones",
-   "summary": "Why phones could not look for updates, and the one line that cures it."
+   "version": "3.02.03",
+   "title": "Phones update in the game",
+   "summary": "Press the line in the menu, watch it fill, and say yes to Android. Saves stay."
   },
   {
    "id": "units59",
