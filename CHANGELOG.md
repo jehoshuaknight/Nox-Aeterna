@@ -1,5 +1,18 @@
 # Changelog
 
+## v3.02.02, 1 January 2027
+
+```
+Questions without a box
+
+- The yes-or-no questions outside a campaign ("Exit the game?") lost their box and stripes. The words stand in a soft
+  shadow across the picture, with the menu's brass needle and star.
+- The download page and the links in The Helios Dispatch open at once. The game no longer asks first.
+
+UNCHANGED
+- Question windows inside a campaign, and everything else from v3.02.01.
+```
+
 ## v3.02.01, 1 January 2027
 
 ```
