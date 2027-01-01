@@ -2,6 +2,18 @@
  "format": 1,
  "articles": [
   {
+   "id": "light78",
+   "links": [],
+   "banner": "",
+   "featured": false,
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "version": "3.03.08",
+   "title": "From 330 megabytes to 13",
+   "summary": "The heaviest thing about every update was what had not changed. Phones now load only the difference, and the old updater can read it too.",
+   "body": "## Carrying coals to Newcastle\nUntil now a phone loaded the whole mod for every update, although it already had nearly all of it: the maps, the music, the pictures. Only about thirteen megabytes were new. From this version on, only those are sent. Less to load, less to break off, and much less room needed on the phone.\n## Say it out loud\nIf a step still fails, the line at the foot of the menu says how much room is missing, and a tap on Copy report puts the whole story on your clipboard, ready to be pasted into a message."
+  },
+  {
    "id": "siorre77",
    "links": [],
    "banner": "siorre77.jpg",

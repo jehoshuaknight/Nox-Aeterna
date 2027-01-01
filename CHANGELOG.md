@@ -1,5 +1,21 @@
 # Changelog
 
+## v3.03.08, 2 January 2027
+
+```
+UPDATES ON PHONES
+- An update is about 13 MB instead of 330 MB: only what has changed. This works
+  for everybody who has v3.02.02 or newer on the phone.
+- It needs about 300 MB less free room. If room is missing, the menu says how
+  much.
+- "Copy report" beside a failed update puts the details on the clipboard.
+
+FILES: ..._Android_Update.zip is for the updater inside the game,
+..._Android_FULL.zip is for installing by hand.
+
+Saves keep working.
+```
+
 ## v3.03.07, 2 January 2027
 
 ```
