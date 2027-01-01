@@ -2,6 +2,18 @@
  "format": 1,
  "articles": [
   {
+   "id": "parcel76",
+   "links": [],
+   "banner": "",
+   "featured": false,
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "version": "3.03.06",
+   "title": "The parcel that kept falling off the lorry",
+   "summary": "Three hundred and thirty megabytes, and at the door of the phone the game said: the download broke off. Sometimes the download was not even the problem. The whole delivery has been rebuilt.",
+   "body": "## Blaming the postman\nAn update on a phone travels in three steps. The file is loaded, a new app is built out of it, and Android is asked to install that app. If the second or third step failed, the game still blamed the connection. Then it threw the parcel away, so the next try began with all three hundred and thirty megabytes again.\n## What is different\nA loaded and checked file now stays on the phone until the new version runs. A broken connection is tried again until you press Stop, and it goes on where it stopped. The line at the foot of the menu names the step that failed, such as a lack of room.\nThe new app is also built straight inside Android's installer. That saves one full copy of the game while it is being installed, and a full phone was our first suspect."
+  },
+  {
    "id": "dark75",
    "links": [],
    "banner": "",

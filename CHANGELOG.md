@@ -1,5 +1,21 @@
 # Changelog
 
+## v3.03.06, 2 January 2027
+
+```
+UPDATES ON PHONES
+- "The download broke off" also appeared when the download was fine and a later
+  step had failed. Every step now says what went wrong.
+- A loaded file is kept. Another try goes on with it and does not load it again.
+- A broken connection is tried again until you press Stop.
+- An update needs one copy of the game less free room.
+
+This version has to be put in by hand once more. The updater inside your
+current version is still the old one.
+
+Saves keep working.
+```
+
 ## v3.03.05, 2 January 2027
 
 ```
