@@ -1,5 +1,37 @@
 # Changelog
 
+## v3.05.00, 2 January 2027
+
+```
+SPEED
+- A resting map is no longer painted from scratch in every frame. Test computer
+  without a graphics card: far view 7 to 14 fps, relief map 6 to 8 fps, phone
+  files 12 to about 19 fps. Big wars and a moving map: about the same as before.
+- Clouds are drawn on their own sheet at half size. They look the same.
+- While the map moves on a slow machine, only the land may be drawn a little
+  smaller, never under 75%. Names, units and windows stay sharp, and the map is
+  in full size as soon as it rests. Graphics on Ultra never does this.
+
+LOOKS
+- Towns glow at night. Moving surf along the coasts by day.
+
+SAFETY AND BUG REPORTS
+- Before a new version writes over a campaign for the first time, the old one is
+  kept in helios_recovery/before_updates.
+- Main menu, at the foot: Bug report. One file with the log, the last actions
+  and the newest campaign.
+
+YOUR OWN FILES
+- helios_mods: put flags, pictures or focus trees into a folder in there, with
+  the same path as in the game, and they are used instead. HOW TO.txt is inside.
+- On a computer, Ctrl+R reads changed pictures and focus trees again.
+
+FILES: ..._Android_Update.zip is for the updater inside the game,
+..._Android_FULL.zip is for installing by hand.
+
+Saves keep working.
+```
+
 ## v3.04.00, 2 January 2027
 
 ```

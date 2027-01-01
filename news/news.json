@@ -2,10 +2,23 @@
  "format": 1,
  "articles": [
   {
+   "id": "night80",
+   "links": [],
+   "banner": "night80.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-02",
+   "version": "3.05.00",
+   "title": "The night shift does twice the work",
+   "summary": "A resting map was painted again from scratch, many times a second, although nothing on it had moved. Now it takes a breath between two strokes. On our test computer a wide view runs twice as fast.",
+   "body": "## Looking at wet paint\nYou stop scrolling, lean back and think about your next move. The game did not. It went on painting every hill of Europe again and again, and most of its strength went into a picture that was already finished.\nNow the finished land is kept and only touched up a few times a second, so that the shadows of the clouds still wander. Move the map, take a province or win a battle, and it is painted in the same moment. The clouds are drawn on a smaller sheet of their own, and next to the old ones we could not tell them apart.\n## The numbers, good and bad\nFrom far away, 7 pictures a second became 14 on a computer without a graphics card. The relief map went from 6 to 8. In the middle of a big war, and while the map is moving, almost nothing changed. How your own machine takes it, only you can tell us.\n## Lights on\nTowns now glow into the night around them, and the surf runs along the coasts by day.\n## Help for the bug hunters\nAt the foot of the menu there is a new word: Bug report. One press puts the log, your last actions and your newest campaign into one file, ready to be sent. And the first time a new version saves your campaign, it puts a copy of the old one aside.\n## Your own files\nThe game makes a folder called helios_mods. Put your own flags, pictures or focus trees in there and they are used instead of ours. Nothing of the game itself is changed, and a note inside the folder explains how.",
+   "caption": "The coast of Germany after dark."
+  },
+  {
    "id": "map79",
    "links": [],
    "banner": "map79.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Fixes",
    "date": "2027-01-02",
    "version": "3.04.00",
