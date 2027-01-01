@@ -15,6 +15,18 @@
    "caption": "Armoured divisions around Germania."
   },
   {
+   "id": "march65",
+   "links": [],
+   "body": "## On the march\nDivisions that leave the same place no longer stand inside each other.\n## Globe Beauty\nThe setting Off now paints the globe like all the others, without clouds.",
+   "banner": "units59.jpg",
+   "featured": false,
+   "category": "Fixes",
+   "date": "2027-01-01",
+   "version": "3.02.05",
+   "title": "Room on the road",
+   "summary": "Marching divisions keep their distance, and Globe Beauty Off no longer smears."
+  },
+  {
    "id": "real60",
    "links": [],
    "body": "## Conquests\nOn phones a conquered province stayed in its old colour until you zoomed in and out. The map is painted in squares, and those squares waited for their turn far too long. Now they are painted as soon as a province changes hands. The bright cover from the last version is gone, and occupied land has its old stripes again.\n## Units\nOn phones tanks and soldiers were only faint shadows while the map stood still. They are solid now. A tank has one size in the world. It gets larger when you come closer and smaller when you go away. Men stand upright, vehicles lie on the slope of the ground, and hills hide what stands behind them.\n## From far away\nWhere units are too small to see, their counters stay. Divisions that are close together share one counter.\n## Graphics\nLow and Medium now paint the land smaller than the screen. Names, counters and units stay in full size.",

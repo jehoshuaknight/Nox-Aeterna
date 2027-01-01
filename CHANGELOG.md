@@ -1,5 +1,21 @@
 # Changelog
 
+## v3.02.05, 1 January 2027
+
+```
+Marching divisions, one painter for the globe
+
+- Divisions that march out close together no longer stand inside each other: one goes on a little along its road until
+  there is room.
+- "Globe Beauty: Off" has the same painter as the other settings. It is the plain ground of "Low" without clouds.
+  Its old painter pushed the last picture about while the map moved.
+
+KNOWN
+- Lorries and tanks of one column can still stand very close.
+- "Off" gains a little speed while the map moves (14 to 16 pictures a second on the test computer) but loses some
+  while it rests (39 to 17), because it no longer shows one old picture again and again.
+```
+
 ## v3.02.04, 1 January 2027
 
 ```
