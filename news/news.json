@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "vote72",
+   "links": [],
+   "body": "## All in, or not\nAn alliance can now vote on a war it backs. If more than half of the members agree, each of them sends money, rifles and a division of its own. Every government votes for its own reasons, and you choose your own share.\n## Focus trees\nGermany, Japan, Italy, the United States, South America and the Russian warlords have new trees, with real effects. Warlords can march on their neighbours.\n## Quieter blocs\nComputer countries no longer found or join alliances on their own. Only the events of the story still do.\n## Questions\nSave, leave and every other yes or no question look like the menu during a campaign too.",
+   "banner": "vote72.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.03.02",
+   "title": "All in, or not",
+   "summary": "Alliances vote on backing a war and every member pays its part. New focus trees for the big four, South America and the Russian warlords.",
+   "caption": "The OFN stands behind Cape Town, April 1963."
+  },
+  {
    "id": "globe71",
    "links": [],
    "body": "## The map\nThe alignment map is now the same globe the four great alliances have. Tap a bloc and the globe turns to it, tap a country to see where it stands.\n## The window\nForeign alignment and the window of every smaller alliance are built like the windows of the four: leader, values, groups, flags, the next move and a guide. You choose its look from twelve styles: four like the great four and eight of your own. The great four keep theirs.\n## Flags\nEvery alliance flies its flag over its land on all alliance globes, and the cloth waves.",
    "banner": "globe71.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.03.01",

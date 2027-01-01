@@ -1,5 +1,30 @@
 # Changelog
 
+## v3.03.02, 1 January 2027
+
+```
+All in, or not
+
+ALLIANCE VOTES
+- An alliance can vote on going all in for one side of a foreign war. If more than half agree, every member that said
+  yes sends its own money, rifles and a division until the war ends. In South Africa that is not only the USA any more:
+  Canada, Australia, New Zealand and others come too.
+- Governments have reasons: trust in the leader, friendship, a rival to stop, distance, an empty treasury, their own war.
+  One such commitment per alliance at a time. Computer leaders call votes themselves.
+- New page ALLIES in the war room: the votes, the reasons, what was sent, and our own share (nothing, money and rifles,
+  a division too). Smaller alliances find it under Members, Forces. If you are asked, a letter comes.
+
+FOCUS TREES
+- New or rebuilt trees for Germany, Japan, Italy, the USA, ten countries of South America and 30 Russian and Siberian
+  states, in the old look and with effects that fit the size of the country.
+- Fixed: a focus that declares a war did nothing while wars between computer countries were switched off.
+
+ALSO
+- Computer countries do not found or join alliances on their own any more. Events of the story still do. You can switch
+  it back on in the settings.
+- "Save game?" and the other yes or no questions look like the menu in a campaign too.
+```
+
 ## v3.03.01, 1 January 2027
 
 ```
