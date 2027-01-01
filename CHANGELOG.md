@@ -1,5 +1,48 @@
 # Changelog
 
+## v3.01.59, 1 January 2027
+
+```
+Country selection without boxes, units and conquests fixed, clearer updates
+
+UNITS
+- Fixed: a tank division turned into infantry when it got an order. The figure asked the province for its type, but
+  marching men have already left the province. It now asks the division itself: standing, marching, during the turn,
+  on arrival and after loading a save.
+- Fixed: flickering. Two neighbouring divisions took turns in front of each other, and the automatic quality aimed
+  at 120 pictures a second, so it kept stepping down on 60 Hz screens.
+- Fixed: you could see inside the tanks. Figures are now solid and drawn as one picture of their own.
+- Fixed: on both flat maps, marching armies stood in the wrong place or were bare numbers when zoomed in.
+- Steel looks dull and dirty, cloth looks like cloth. No shine. Soft shadow where they stand. Same models as before.
+
+CONQUERED PROVINCES
+- They change colour at once, from every height, on the globe and on both flat maps. Before, it took 15 seconds or more
+  in the test.
+- New conquests keep a thin outline for two turns. Provinces too small to see carry a small flag.
+
+COUNTRY SELECTION, SCENARIOS, OPTIONS
+- No more wall of flags and no panels. The blocs are a list along a brass needle. Press one and its countries open.
+- Portraits fade into the picture. The globe stays in the middle and is always in daylight here.
+- A scenario fills the screen with its picture and story. Nothing loads until you press "Open this scenario".
+- Options, Map modes, Load Game, Select Map, map scale and Random Game have the same look.
+- All information and functions of v3.01.58 are still there. The main menu is unchanged.
+
+UPDATES
+- The line at the bottom of the menu says what is going on: Checking, Up to date, Update available, Downloading,
+  Verifying, Ready to install, No internet, Server unavailable, Limit reached, Check failed. With Retry.
+- It tries again by itself after 30 seconds, 2 minutes and 10 minutes.
+- The downloaded file is read again from the disk and compared before it is offered for installing.
+- Every step is written to helios_update/log.txt.
+
+KNOWN
+- With many divisions close together at the nearest zoom, a picture took up to 15% longer in the test without a
+  graphics card (Quality High). Medium and Low use a smaller picture for the figures.
+- A scenario without its own page (editor scenarios) shows only its name, date and author.
+
+UNCHANGED
+- Saves, settings, main menu, newspaper, scenario editor.
+```
+
 ## v3.01.58, 1 January 2027
 
 ```

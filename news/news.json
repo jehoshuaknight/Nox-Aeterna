@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "units59",
+   "links": [],
+   "body": "## Divisions\nA tank division turned into infantry as soon as it had an order. Men on the march have already left their province, and the figure asked the province what it was. It now asks the division. That holds while it stands, marches, arrives and after loading a save.\n## Figures\nFigures no longer flicker, and you no longer see through them. Steel is dull and dirty, uniforms look like cloth. The models are the same as before.\n## Conquests\nA conquered province changes colour at once, on the globe and on both flat maps. It keeps a thin outline for two turns. Where a province is too small to see, a small flag marks it.\n## Choosing a country\nThe wall of flags and the panels are gone. The blocs stand in a list, and pressing one opens its countries. Scenarios fill the screen with their picture and story.\n## Updates\nThe line at the bottom of the menu says what the updater is doing and why a check failed. Retry starts a new check.",
+   "banner": "units59.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.01.59",
+   "title": "Tanks stay tanks, conquests show at once",
+   "summary": "Divisions keep their type on the march, figures no longer flicker, and a conquered province changes colour at once. Choosing a country now works without boxes.",
+   "caption": "Six divisions around Germania."
+  },
+  {
    "id": "select58",
    "links": [],
    "body": "## Choosing a country\nPress a flag on the wall or a country on the globe, and the globe turns there. The file on the right shows the leader, the government and the figures of the scenario. Three more pages hold its history, the people who matter and what is special about playing it.\n## Fifty written histories\nFifty countries in Brave New World have their own history, people and problems. A red mark on the flag shows which. Every other country still has its real figures.\n## Scenarios\nAll scenarios are on one sheet with their date, their blocs and their background. Reading about one does not load it. Open it when you are sure.\n## Games screen\nThe boxes are gone. The list stands along the needle, next to the turning globe.\n## What is missing\nArmies are empty until a campaign starts, so no military strength is shown. The world rank is shown instead.",
    "banner": "select58.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.01.58",
