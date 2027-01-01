@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "battle66",
+   "links": [],
+   "body": "## The report\nIt used to count the last man the old rules leave behind. Now it shows everybody who fought, who fell, how long it took and why it ended.\n## Losses\nBattles cost both sides about two and a half times as many men.\n## Mobilizing\nEvery division costs half the money.\n## Downloads\nAn update goes on where it broke off.",
+   "banner": "battle66.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.02.06",
+   "title": "Battles that count",
+   "summary": "The report shows the real numbers, battles cost more men, and divisions cost half the money.",
+   "caption": "The new report after a battle."
+  },
+  {
    "id": "steel64",
    "links": [],
    "body": "## Steel and cloth\nGaps and joints on tanks are darker, and their edges are worn to bare metal. Uniforms show their folds.\n## Proportions\nSoldiers are a third smaller beside tanks and lorries.\n## Lighter from far away\nFigures that are small on the screen need fewer triangles. The models are the same.",
    "banner": "steel64.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.02.04",

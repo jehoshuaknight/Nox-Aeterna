@@ -1,5 +1,25 @@
 # Changelog
 
+## v3.02.06, 1 January 2027
+
+```
+Battles that count, cheaper divisions, downloads that do not give up
+
+BATTLES
+- Fixed: the window after a battle said "1 against 24,026, lost 1". The battle was fought with everybody, but the
+  window counted the last man the old rules leave behind. It now shows the men who fought and the men who fell.
+- Battles cost about two and a half times as many men, for both sides and for computer countries too.
+- The window has no box any more: flags, losses, strength, how long it took and why it ended. A province nobody
+  defended says so.
+
+DIVISIONS
+- Mobilizing costs half the money, for every kind of division and every country.
+
+UPDATES
+- A download goes on where it broke off, by itself, and also after Stop or after closing the game. Before, one short
+  break threw everything away.
+```
+
 ## v3.02.05, 1 January 2027
 
 ```
