@@ -1,5 +1,38 @@
 # Changelog
 
+## v3.03.07, 2 January 2027
+
+```
+ASKED FOR BY SIORRE
+- Economic Command > Empire: all vassals, their loyalty, and orders to them:
+  autonomy, share of their fields, whose money they use, a levy, annexation.
+  No more trade deals with your own vassals.
+- Vassals count in the ranking of their overlord, more if they are loyal.
+- Settlers of the overlord slowly move to his vassals.
+- Annexed vassals keep stability by loyalty and by years under you.
+- Fields show "Overlord (via Vassal)". You can improve them, three steps.
+- Currencies: the strength follows from value and from the economy that uses
+  them, vassals included. The five strongest give cheaper loans, better trade
+  deals and cheaper imports.
+- Closed straits cost 5% of income, 3 points more every turn, up to 35%, for
+  those who need them. You can ask for them to be opened, pay or threaten.
+- Contracts can be signed on their own: how often, highest price, and money
+  that must stay in the treasury.
+- A new vassal can be planned on occupied land. The land stays occupied until
+  the war is over. Then you choose its provinces by war score.
+- Air Operations (in the air window): scouting, city raids, control of a
+  region, raids on industry. No division needed. Computers bomb cities too.
+
+FIXED
+- Intelligence > Agency: nothing is cut off at the bottom, the title no longer
+  runs into the budget.
+- Lists at the left edge stand beside COLD WAR, ALIGN, HELP and SPACE.
+- Wars of a loaded save were missing in some lists of enemies.
+- Contracts name the nearest town when a province has no name.
+
+Saves keep working.
+```
+
 ## v3.03.06, 2 January 2027
 
 ```

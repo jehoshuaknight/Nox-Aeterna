@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "siorre77",
+   "links": [],
+   "banner": "siorre77.jpg",
+   "featured": true,
+   "category": "Mechanics",
+   "date": "2027-01-02",
+   "version": "3.03.07",
+   "title": "Siorre builds an empire and finds thirteen holes in it",
+   "summary": "Spain ruled half the world, and its peso was not even first. The colonies printed their own money, the oil in Texas belonged to nobody in particular, and an annexed colony fell apart in a day. Siorre wrote it all down. Here is what has changed.",
+   "body": "Siorre was building a scenario of his own, Pax Hispanica, in which Spain holds nearly all of the Americas. On paper it was the greatest empire on earth. In the game it was a country with many strangers around it. His report lists thirteen points, and most of them ask the same question: what is an overlord good for?\n## The crown gets an office\nEconomic Command has a new page, Empire. Every vassal stands there with his people, his treasury and his loyalty. You no longer offer him trade deals. You give orders: how much freedom he has, how much of his oil is yours, and whose money he prints. Kind orders cost income. Harsh ones cost loyalty, and a disloyal vassal remembers.\nHis strength now counts for you as well. Part of it goes into your place in the ranking, more if he is loyal, and no vassal stands above his own overlord any more. Settlers from your country move there slowly, year after year.\n## The day after the annexation\nAn annexed land used to drop to zero stability. What it keeps now depends on how loyal it was and how long it lived under you. A faithful colony of three years barely notices. One that hated you burns.\n## Money that weighs something\nA currency is now as strong as its value and the economy that pays with it, vassals included. The five strongest in the world bring cheaper loans, better trade deals and cheaper imports.\n## A cork in the bottle\nSiorre saw Egypt and Iran close their straits, and hardly anyone felt it. That is over. A closed strait takes five percent of the income of those who depend on it, then eight, then eleven, up to thirty-five. You can ask for it to be opened, pay for it, or threaten.\n## Pilots without a division\nAircraft fly on their own now. The new page Air Operations sends scouts over a foreign country, bombers to its cities and factories, and fighters into a sky of your choice. Every flight can fail, and some do not come home.\n## And the small print\nContracts can sign themselves, inside limits that you set. Land you occupy can be set aside for a new vassal, and when the war is won you choose his provinces with your war score. The Intelligence window shows its last rows again, and the lists at the left edge have moved out from under the buttons.",
+   "caption": "The new page Empire, with the orders at the right."
+  },
+  {
    "id": "parcel76",
    "links": [],
    "banner": "",
@@ -29,7 +42,7 @@
    "id": "hunters74",
    "links": [],
    "banner": "hunters74.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Fixes",
    "date": "2027-01-02",
    "version": "3.03.04",
