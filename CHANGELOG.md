@@ -1,5 +1,44 @@
 # Changelog
 
+## v3.02.00, 1 January 2027
+
+```
+Engine V3, first stage: conquests, real size of units
+
+CONQUERED PROVINCES
+- Fixed: on phones a conquered province stayed in its old colour until you zoomed in and out. The map is painted in
+  squares, and a square was only renewed when a speed measured at the start allowed it. Phones measure far too slow.
+  Zooming paints everything at once, which is why it helped. Now every visible square that is out of date is painted
+  within a few pictures, on the globe and on the relief map.
+- The bright cover over new conquests from v3.01.59 is gone. Occupied land has its old stripes again.
+
+UNITS
+- Fixed: on phones tanks and soldiers were only faint shadows while the map stood still. They are solid now.
+- A tank has one size in the world. Come closer and it gets larger, go away and it gets smaller. Before, it stopped
+  growing at 150 pixels, so it shrank on the ground the closer you came.
+- Figures no longer lean towards the camera. Men stand upright, vehicles lie on the slope of the ground.
+- Units stand at a fixed place in their province and no longer slide when you zoom.
+- Hills in front of a unit hide it.
+- Two figures no longer stand inside each other.
+- Too small to see: the figure goes, the counter stays. From further away, where no counters were shown before, divisions
+  close together now share one counter: your own, your allies' and your enemies' in a war.
+
+GRAPHICS
+- Low paints the land at 70% and Medium at 85% of the screen, High and Ultra at 100%. Borders' colours, names, counters
+  and units stay in full size. The size no longer changes with the speed of the last second.
+- The border check runs when a province changes hands, not eight times a second.
+
+ANDROID
+- The pack can hold more than one classes.dex. This version still needs only one.
+
+KNOWN
+- "Globe Beauty: Off" still uses the old way of painting.
+- Where divisions stand very close together, some have only a counter.
+
+UNCHANGED
+- Saves, settings, main menu, country selection, models.
+```
+
 ## v3.01.59, 1 January 2027
 
 ```

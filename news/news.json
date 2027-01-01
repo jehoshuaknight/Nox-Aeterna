@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "real60",
+   "links": [],
+   "body": "## Conquests\nOn phones a conquered province stayed in its old colour until you zoomed in and out. The map is painted in squares, and those squares waited for their turn far too long. Now they are painted as soon as a province changes hands. The bright cover from the last version is gone, and occupied land has its old stripes again.\n## Units\nOn phones tanks and soldiers were only faint shadows while the map stood still. They are solid now. A tank has one size in the world. It gets larger when you come closer and smaller when you go away. Men stand upright, vehicles lie on the slope of the ground, and hills hide what stands behind them.\n## From far away\nWhere units are too small to see, their counters stay. Divisions that are close together share one counter.\n## Graphics\nLow and Medium now paint the land smaller than the screen. Names, counters and units stay in full size.",
+   "banner": "real60.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.02.00",
+   "title": "Conquests appear without zooming",
+   "summary": "Conquered provinces change colour at once on phones too, in the old occupation style. Tanks and soldiers have one size in the world and stand on the ground.",
+   "caption": "An armoured division north of the Alps."
+  },
+  {
    "id": "units59",
    "links": [],
    "body": "## Divisions\nA tank division turned into infantry as soon as it had an order. Men on the march have already left their province, and the figure asked the province what it was. It now asks the division. That holds while it stands, marches, arrives and after loading a save.\n## Figures\nFigures no longer flicker, and you no longer see through them. Steel is dull and dirty, uniforms look like cloth. The models are the same as before.\n## Conquests\nA conquered province changes colour at once, on the globe and on both flat maps. It keeps a thin outline for two turns. Where a province is too small to see, a small flag marks it.\n## Choosing a country\nThe wall of flags and the panels are gone. The blocs stand in a list, and pressing one opens its countries. Scenarios fill the screen with their picture and story.\n## Updates\nThe line at the bottom of the menu says what the updater is doing and why a check failed. Retry starts a new check.",
    "banner": "units59.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.01.59",
