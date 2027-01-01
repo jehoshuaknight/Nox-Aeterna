@@ -15,6 +15,18 @@
    "caption": "An armoured division north of the Alps."
   },
   {
+   "id": "net61",
+   "links": [],
+   "body": "## The cause\nOn phones the game said that the system blocks the connection. Helios is put into your own APK, and an APK may only go online when its AndroidManifest.xml asks for it. Many copies do not ask.\n## The cure\nAdd one line to AndroidManifest.xml. INSTALL.txt in the Android pack has it, step 3. Without that line the game now says so, and a tap opens the download page in your browser.",
+   "banner": "android.jpg",
+   "featured": false,
+   "category": "Fixes",
+   "date": "2027-01-01",
+   "version": "3.02.01",
+   "title": "Updates on phones",
+   "summary": "Why phones could not look for updates, and the one line that cures it."
+  },
+  {
    "id": "units59",
    "links": [],
    "body": "## Divisions\nA tank division turned into infantry as soon as it had an order. Men on the march have already left their province, and the figure asked the province what it was. It now asks the division. That holds while it stands, marches, arrives and after loading a save.\n## Figures\nFigures no longer flicker, and you no longer see through them. Steel is dull and dirty, uniforms look like cloth. The models are the same as before.\n## Conquests\nA conquered province changes colour at once, on the globe and on both flat maps. It keeps a thin outline for two turns. Where a province is too small to see, a small flag marks it.\n## Choosing a country\nThe wall of flags and the panels are gone. The blocs stand in a list, and pressing one opens its countries. Scenarios fill the screen with their picture and story.\n## Updates\nThe line at the bottom of the menu says what the updater is doing and why a check failed. Retry starts a new check.",

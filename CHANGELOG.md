@@ -1,5 +1,22 @@
 # Changelog
 
+## v3.02.01, 1 January 2027
+
+```
+Updates on phones
+
+- Why phones said "The system blocks the connection": Helios is put into your own APK, and an APK may only go online
+  when its AndroidManifest.xml asks for the internet. The mod cannot give itself that permission.
+  INSTALL.txt in the Android pack now has the line to add (step 3).
+- Without that line the menu now says "This app has no internet permission", and a tap opens the download page in the
+  browser. It no longer asks the server again and again.
+- On a computer the same trouble now reads "A firewall blocks Java".
+- Opening a web page from the game on Android 11 and newer no longer depends on a question the phone may answer wrongly.
+
+UNCHANGED
+- Everything else is v3.02.00.
+```
+
 ## v3.02.00, 1 January 2027
 
 ```
