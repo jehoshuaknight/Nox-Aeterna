@@ -1,5 +1,44 @@
 # Changelog
 
+## v3.03.03, 1 January 2027
+
+```
+Money, and how people live
+
+ECONOMIC COMMAND
+- New from the ground up: the globe in the middle, your money on the left, GDP, people, technology and quality of life on
+  the right. Tap a country on the globe to see its figures.
+- Budget: the money runs as a river through the treasury, every band as broad as its sum. See the plan, this turn, the last
+  turn or the last twelve, and how long the treasury lasts.
+- Policy shows what a new tax rate or budget would do before you put it in force.
+- Trade, debt, treaties, currency, contracts, fleet and air raids on the economy are all still there. Oil, gas and metal
+  fields and the straits are on the globe.
+- Automatic investing has limits now: how much must stay in the treasury, how much one round may take. It never runs while
+  the budget is in deficit, it says why it waits, and the settings are saved.
+
+QUALITY OF LIFE
+- New page: how people live in every country, out of 100. Made of earnings, living conditions, public goods, freedom,
+  contentment and safety, all from the game's own numbers. It shows the best and worst countries and provinces. It is a
+  reading only, it changes nothing in the game.
+
+STATISTICS
+- New as well: GDP, people, living, army, science, land, stability, alliances, comparison of up to six countries, trends
+  over time. Everything the old window had is in it.
+- Alliances fly their flags on the globe and can be compared with each other.
+
+FIXED
+- "Isn't responding" on phones: Android no longer waits for the game while it loads, turns the screen or goes to the
+  background, and the game is no longer killed after four seconds when you leave it during loading.
+- The budget graph showed an old number instead of the treasury (1K instead of 52,581).
+- The growth index was partly made up by the investments themselves. It is measured now.
+- Help in a world crisis could never be used. It works now.
+- Three kinds of inflation took money without saying so. They are shown together, with the reason.
+
+ALSO
+- The newspaper in the main menu has an X. It comes back with the next version, or when you tap its name.
+- 44 new brass icons.
+```
+
 ## v3.03.02, 1 January 2027
 
 ```

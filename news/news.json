@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "money73",
+   "links": [],
+   "body": "## Follow the money\nEconomic Command is new. The globe stands in the middle, and the budget runs as a river through the treasury: what comes in from the left, what goes out to the right. You see what a new tax rate does before you put it in force.\n## How people live\nEvery country now has a quality of life, out of 100. It is made of earnings, living conditions, public goods, freedom, contentment and safety, all from the game's own numbers.\n## Statistics\nCompare up to six countries or whole alliances, now and over time. A tap on the globe picks a country.\n## \"Isn't responding\"\nPhones could stop answering while the game loaded, and the game closed when you left it at that moment. Android no longer has to wait for the game there.\n## This newspaper\nThe X in the corner lays it aside. The next version brings it back.",
+   "banner": "money73.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.03.03",
+   "title": "Follow the money",
+   "summary": "Economic Command and Statistics are new, with the globe in the middle. Every country now shows how its people live. Phones no longer stop responding while the game loads.",
+   "caption": "The budget of the Reich, 1962."
+  },
+  {
    "id": "vote72",
    "links": [],
    "body": "## All in, or not\nAn alliance can now vote on a war it backs. If more than half of the members agree, each of them sends money, rifles and a division of its own. Every government votes for its own reasons, and you choose your own share.\n## Focus trees\nGermany, Japan, Italy, the United States, South America and the Russian warlords have new trees, with real effects. Warlords can march on their neighbours.\n## Quieter blocs\nComputer countries no longer found or join alliances on their own. Only the events of the story still do.\n## Questions\nSave, leave and every other yes or no question look like the menu during a campaign too.",
    "banner": "vote72.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.03.02",
