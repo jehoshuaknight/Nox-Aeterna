@@ -1,5 +1,49 @@
 # Changelog
 
+## v3.03.00, 1 January 2027
+
+```
+The Balance of Power
+
+FOREIGN ALIGNMENT
+- New window ALIGN (left edge, or the tile ALIGNMENT beside the alliance globes) for every country outside the four
+  great blocs: Countries, Agreements, Letters, Rules, and Alliance if you belong to one.
+- Every country has an alignment toward every bloc, in nine stages from Hostile to Member. It follows from relations,
+  ideology, trade, borders, dependency, wars and what was done to each other. Each country page shows the reasons.
+  Membership is a separate, signed thing.
+- New map mode "Foreign alignment", on the globe and on the flat map: legend, card of the country you tap, and one bloc
+  alone when you tap it.
+
+DIPLOMACY
+- 36 agreements with a real effect: loans with instalments, aid, investment, concessions, sanctions, embargo, arms,
+  advisers, volunteers, guarantees, access, pacts, mediation and more. What cannot be signed says why.
+- Requests are answered next turn by letter: accepted, a condition, a smaller sum, another offer, later, or no, with the
+  reasons. Ask to Join is really decided by the alliance. You can invite countries and they can ask you.
+- Dependency: debts, weapons, firms, concessions and advisers count, and it falls again when you pay and diversify.
+
+THE COMPUTER
+- Each great power has its own goals and acts with a reason, a price and a pause. No random alliances.
+- Help comes when something happened (an attack, a crisis, a broken budget) and is paid from real stocks and treasuries.
+  Loans, conditions, foreign troops and wars always need your word. Under "Rules" you can allow the rest.
+
+ALLIANCES
+- Any two willing countries can found one. Its window: Overview, Members, Diplomacy, Forces, Economy, Identity.
+- Identity changes name, short name, flag and colour, also for OFN, Pakt, Sphere and Triumvirate. Votes, succession and
+  events go on working.
+- New tab rows in all alliance windows.
+
+PICTURE LIBRARY
+- All 7,734 flags of the game are now in the event editor's library, under "Flags", with search. The alliance window
+  uses the same library.
+- Fixed: importing a picture failed on phones, because the app may not write into the shared folder. It now uses its own.
+- Fixed: 16-bit PNG and very large photos could not be imported. They are converted now.
+- PC cannot read WebP and says so. Android reads it itself.
+
+ANDROID
+- This version has two code files, classes.dex and classes2.dex. The update inside the game handles both. If you install
+  by hand, add both.
+```
+
 ## v3.02.06, 1 January 2027
 
 ```

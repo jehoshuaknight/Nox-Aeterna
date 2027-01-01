@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "balance70",
+   "links": [],
+   "body": "## Foreign alignment\nEvery country leans somewhere, and the new window ALIGN shows where and why. The map has a mode for it.\n## Negotiations\n36 agreements, from loans and arms to guarantees and sanctions. Governments answer by letter and give their reasons. Nobody puts you into debt or war without your word.\n## Your own alliance\nFound one with any willing country, invite others, and choose its name, colour and flag. All flags of the game are in the picture library now.\n## Pictures\nImporting a picture works on phones again.",
+   "banner": "balance70.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.03.00",
+   "title": "The Balance of Power",
+   "summary": "Countries lean toward blocs, negotiate for reasons and found their own alliances. A new map shows who stands where.",
+   "caption": "Who stands with whom, February 1962."
+  },
+  {
    "id": "battle66",
    "links": [],
    "body": "## The report\nIt used to count the last man the old rules leave behind. Now it shows everybody who fought, who fell, how long it took and why it ended.\n## Losses\nBattles cost both sides about two and a half times as many men.\n## Mobilizing\nEvery division costs half the money.\n## Downloads\nAn update goes on where it broke off.",
    "banner": "battle66.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.02.06",
