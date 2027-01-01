@@ -1,5 +1,24 @@
 # Changelog
 
+## v3.03.01, 1 January 2027
+
+```
+One globe for everybody
+
+- The alignment map is the globe of the four great alliances now: the same land, borders, glow and stars. The old
+  coloured campaign map is gone. Choosing "Foreign alignment" among the map modes opens the globe.
+- Tap a bloc: the globe turns to it and shows it alone. Tap a country: a card tells where it stands.
+- Foreign alignment and the window of every smaller alliance are built from the pieces the windows of the OFN, Pakt,
+  Sphere and Triumvirate share: leader card, value tiles, group buttons, members with flags, "Next move" and the
+  question mark with a guide.
+- Twelve window styles to choose from under "Name, flag and style": Free Nations, Pakt, Sphere, Triumvirate, Red, Gold,
+  Purple, Steel, Orange, Ice, Olive and Black. Communist alliances start in red. The great four are locked to their own.
+- Flags on the globe, waving: on OFN, Pakt, Sphere, Triumvirate, ALL and Alignment every alliance flies its flag over its
+  members' land. Smaller alliances fly their leader's flag until they choose one.
+- Fixed: the globe did not show how close a country is to a bloc. Members are bright now, partners, friends and contacts
+  paler step by step, and countries that follow nobody are dark.
+```
+
 ## v3.03.00, 1 January 2027
 
 ```

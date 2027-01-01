@@ -2,11 +2,24 @@
  "format": 1,
  "articles": [
   {
+   "id": "globe71",
+   "links": [],
+   "body": "## The map\nThe alignment map is now the same globe the four great alliances have. Tap a bloc and the globe turns to it, tap a country to see where it stands.\n## The window\nForeign alignment and the window of every smaller alliance are built like the windows of the four: leader, values, groups, flags, the next move and a guide. You choose its look from twelve styles: four like the great four and eight of your own. The great four keep theirs.\n## Flags\nEvery alliance flies its flag over its land on all alliance globes, and the cloth waves.",
+   "banner": "globe71.jpg",
+   "featured": true,
+   "category": "Updates",
+   "date": "2027-01-01",
+   "version": "3.03.01",
+   "title": "One globe for everybody",
+   "summary": "The alignment map uses the globe of the great alliances, and every smaller alliance gets a window like theirs.",
+   "caption": "An alliance under its flag, February 1962."
+  },
+  {
    "id": "balance70",
    "links": [],
    "body": "## Foreign alignment\nEvery country leans somewhere, and the new window ALIGN shows where and why. The map has a mode for it.\n## Negotiations\n36 agreements, from loans and arms to guarantees and sanctions. Governments answer by letter and give their reasons. Nobody puts you into debt or war without your word.\n## Your own alliance\nFound one with any willing country, invite others, and choose its name, colour and flag. All flags of the game are in the picture library now.\n## Pictures\nImporting a picture works on phones again.",
    "banner": "balance70.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-01",
    "version": "3.03.00",
