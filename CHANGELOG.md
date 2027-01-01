@@ -1,5 +1,30 @@
 # Changelog
 
+## v3.04.00, 2 January 2027
+
+```
+THE MAP KEEPS UP
+- Fast scrolling no longer leaves provinces as blurred boxes until you zoom.
+  What is missing on the screen is painted first, every frame, until it is done.
+- A pressed province turns gold in the same moment, on the globe and on the
+  relief map. Before, pressing one sent parts of the map back to be painted.
+- Conquered provinces change colour without a zoom.
+- Sharp edges: the seams between painted squares close by themselves.
+
+UNITS
+- The 3D units are twice as large. They keep their distance with a new grid
+  that finds neighbours without comparing every unit with every other one.
+
+TURNS
+- The alliance check added in v3.03.07 no longer runs again for every
+  country and province within a turn.
+
+FILES: ..._Android_Update.zip is for the updater inside the game,
+..._Android_FULL.zip is for installing by hand.
+
+Saves keep working.
+```
+
 ## v3.03.08, 2 January 2027
 
 ```

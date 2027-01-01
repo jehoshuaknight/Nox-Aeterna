@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "map79",
+   "links": [],
+   "banner": "map79.jpg",
+   "featured": true,
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "version": "3.04.00",
+   "title": "The map that could not keep up",
+   "summary": "Scroll quickly across Russia, and half of it arrived as blurred boxes. Press a province, and the gold came late or not at all. Everybody knew the cure: zoom in, zoom out. Nobody should have to know it.",
+   "body": "## A painter with a teaspoon\nThe ground of the globe is not drawn anew in every moment. It is painted once, square by square, and then kept. The painter was told at the start how fast he could work, and that number was wrong. So he put a teaspoon of paint on a wall the size of a continent, and the far provinces stayed blurred until a zoom made him do everything at once.\nNow he looks at what is missing on the screen and paints that first. What you can see comes before what you cannot, and an empty square always gets a rough picture before any other is made fine.\n## What we measured\nWe threw the map across the screen five times, with the phone files on our test computer. Before, more than half of the screen was boxes on average. Now it is about four percent, and when the map stands still there are none. How it runs on your own phone is something only you can tell us.\n## Gold at once\nThe province you press no longer waits for the painter. Its gold is laid over the map in the same moment, with a thin and clean edge, on the globe and on the relief map. Conquered land changes its colour without a zoom.\n## Soldiers you can see\nThe figures on the map stand twice as tall as before. They make room for each other with a new grid, which finds the neighbours of a soldier without asking everybody on the map.",
+   "caption": "Novosibirsk, seconds after a fast scroll."
+  },
+  {
    "id": "light78",
    "links": [],
    "banner": "",
@@ -17,7 +30,7 @@
    "id": "siorre77",
    "links": [],
    "banner": "siorre77.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Mechanics",
    "date": "2027-01-02",
    "version": "3.03.07",
