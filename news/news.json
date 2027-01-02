@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "reload90",
+   "links": [],
+   "banner": "reload90.jpg",
+   "category": "Updates",
+   "date": "2027-01-02",
+   "title": "The phone is asked before it is handed a gigabyte",
+   "summary": "Some phones loaded an update and then reported a problem parsing the package. Version 3.08.04 first shows Android a small sample of the package and builds the large one only in a form that Android can read.",
+   "body": "The sample weighs about 22 megabytes and has the same table of contents as the real thing, 91,000 entries long. The phone reads it the way a landlord reads a contract: the first page carefully, the rest on trust. If it says no, the next form is offered. A new button, Reload the game, then takes care of the rest.\n## Release notes\n- Added: Reload the game, a large button in the main menu as soon as an update is loaded. On a PC the game restarts by itself, on a phone Android asks once\n- Added: Later, which leaves the update waiting at the foot of the menu\n- Changed: phones test the form of the package with Android before the update is put together\n- Changed: after a refusal the next attempt starts with another form\n- Changed: the bug report names the forms that were tested and what Android answered\n## Still open\nThe message about parsing was seen on a real phone and could not be repeated on a computer. Its exact cause is not proven yet.\n## Good to know\nThe installer that runs is always the one of the version already on the phone. If the update to 3.08.04 is refused, put it in by hand once. INSTALL.txt explains the short way.",
+   "featured": true,
+   "caption": "Loaded, and one button away.",
+   "version": "3.08.04"
+  },
+  {
    "id": "old89",
    "links": [],
    "banner": "old89.jpg",
@@ -10,7 +23,7 @@
    "title": "The old icons return to work",
    "summary": "The Works and the bottom bar use the original icons of the game again, from the wrench to the recruiting sign. Version 3.08.03 also removes a menu page that said everything twice.",
    "body": "The brass signs in The Works lasted one day. Players wanted the ones they know, and the old drawings were still in the archive: the helmet, the truck, the anchor and a pair of festival glasses that had not been emptied. They have been redrawn larger from the same pictures, so they stay sharp on a phone.\n## Release notes\n- Changed: every sign in The Works is an original one, on all six pages and under Mobilize\n- Changed: the bottom bar shows the original signs for Move, Mobilize, Build, Move To and all province figures\n- Changed: Back from New Game, Load Game and Achievements leads straight to the main menu\n- Removed: the page in between, which repeated New Game, Continue, Load Game, Tutorial and Achievements\n## Good to know\nChoosing another map and Age of Civilizations are still there, under Other Modes.",
-   "featured": true,
+   "featured": false,
    "caption": "Mobilize, with its old signs.",
    "version": "3.08.03"
   },

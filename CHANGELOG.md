@@ -1,5 +1,20 @@
 # Changelog
 
+## v3.08.04, 2 January 2027
+
+```
+Updates
+- New button "Reload the game" in the main menu as soon as an update is loaded. PC: the game closes and starts again. Phone: Android asks once, then press Open.
+- "Later" puts it away. It stays at the foot of the menu.
+
+Phones
+- "Problem parsing the package": before the update is put together, the game now asks Android with a small sample which form of the package it can read, and uses that one.
+- After a refusal the next attempt starts with another form.
+- "Copy report" and "Bug report" name the forms that were tested and what Android answered.
+
+The installer that runs is the one of the version already on the phone. If the update from 3.08.03 or older to this version is refused, put it in by hand once (see INSTALL.txt).
+```
+
 ## v3.08.03, 2 January 2027
 
 ```
