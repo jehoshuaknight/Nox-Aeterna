@@ -1,5 +1,19 @@
 # Changelog
 
+## v3.07.01, 2 January 2027
+
+```
+Project Helios v3.07.01
+
+Fixed
+- Phone: "Loaded, but not installed: zip64 is not supported". The APK holds more than 65,535 files, which needs a larger zip format. The installer can now read it, write it and sign it.
+- Phone: the note "Printed copy, news server not reached" no longer lies over "Community" in the newspaper.
+
+Important for phones
+- This version has to be put in by hand once. The installer that fails is part of the old version, so it cannot load its own repair. See INSTALL.txt, "The short way".
+- Nothing else changed since 3.07.00.
+```
+
 ## v3.07.00, 2 January 2027
 
 ```
