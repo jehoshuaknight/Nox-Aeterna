@@ -2,10 +2,23 @@
  "format": 1,
  "articles": [
   {
+   "id": "deals81",
+   "links": [],
+   "banner": "deals81.jpg",
+   "featured": true,
+   "category": "Mechanics",
+   "date": "2027-01-02",
+   "version": "3.06.00",
+   "title": "Wanted: tanks. Instalments accepted",
+   "summary": "The Contracts page used to sell buildings and nothing else. Now it sells vehicles, guns and whole programmes for a region. You can haggle, pay in parts, and sell your own weapons to friends.",
+   "body": "## A showroom for generals\nMost countries of 1962 make rifles and little more. Vehicles and artillery come out of factories that few have built, and an armoured division without vehicles is a long queue of men. The Contracts page now has a counter for weapons. Krupp, Chrysler, Mitsubishi and Vickers-Armstrongs stand behind it, and so do the companies of your allies.\n## Growth, by the region\nOther firms offer to lift a province and its neighbours. Some bring development, turn by turn, as far as your technology allows. Others bring happiness and order. If the province changes hands before the work is done, half the money comes back.\n## Haggling\nEvery offer can be pushed: cheaper, faster or better. Something else gets worse each time, and with every push it grows more likely that they take their hat and go. Then you choose. Pay everything now, or a part every turn, which costs more in the end.\n## Selling\nMembers of your alliance, your vassals and the sides you support in other people's wars can order from you. The weapons leave your own stockpile, so think twice before you send the last guns away.\n## What can go wrong\nCheap companies are late and deliver scrap. Ships are lost behind blockades and closed straits. And now and then money disappears, and a letter asks what you will do: investigate, look away or tear up the contract. Computer countries buy by the same rules. Up to eight contracts can run at once.",
+   "caption": "The new counter in Economic Command."
+  },
+  {
    "id": "night80",
    "links": [],
    "banner": "night80.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Updates",
    "date": "2027-01-02",
    "version": "3.05.00",

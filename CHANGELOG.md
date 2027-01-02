@@ -1,5 +1,30 @@
 # Changelog
 
+## v3.06.00, 2 January 2027
+
+```
+CONTRACTS (Economic Command, page Contracts)
+- Four kinds: Weapons, Growth, Buildings, Sell. Eight can run at once (was four).
+- Weapons: infantry equipment, vehicles and artillery for our stockpile. Bought
+  weapons stay, even when the depots are full.
+- Growth: development, or happiness and order, for a province and its neighbours.
+- Sell: allies, vassals and the sides we support in proxy wars order from our
+  stockpile.
+- Real companies for about thirty countries, invented ones elsewhere. Companies
+  of our allies offer too. Their state gets a tenth of the price.
+- Haggle over price, speed and quality. Every push costs something else and can
+  make them walk away. The chance is shown.
+- Pay all at once, or a part every turn for 12% more.
+- Trouble: delays, useless weapons, losses on the way (blockades, closed
+  straits, war), and bribes, where a letter asks for a decision.
+- Computer countries buy by the same rules.
+
+FILES: ..._Android_Update.zip is for the updater inside the game,
+..._Android_FULL.zip is for installing by hand.
+
+Saves keep working.
+```
+
 ## v3.05.00, 2 January 2027
 
 ```
