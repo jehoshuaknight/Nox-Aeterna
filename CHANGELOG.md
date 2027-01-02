@@ -1,5 +1,19 @@
 # Changelog
 
+## v3.08.06, 2 January 2027
+
+```
+Android
+- Fixed: "INSTALL_PARSE_FAILED_NOT_APK" and "Failed to load asset path" on Android 11 and older. Those phones see only 65,535 files of an app, Helios has more than 90,000. The small files now lie in one.
+- New for the PC: Make_Android_APK.bat. Drag your APK onto it and get a signed one for every Android from 8 on (see INSTALL.txt).
+- Updates inside the game on phones put the small files into one as well.
+
+Economic Command
+- New handshake icon for vassals and tribute, larger and clearer.
+- The bands of the budget have smooth edges and end softly.
+- Politics, recruits, construction, space and "Other" have their own icons in the budget.
+```
+
 ## v3.08.05, 2 January 2027
 
 ```

@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "pack92",
+   "links": [],
+   "banner": "pack92.jpg",
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "title": "Ninety thousand files move into one drawer",
+   "summary": "Android 11 and older can see only 65,535 files of an app. Helios has more than 90,000, so those phones called it no app at all. Version 3.08.06 puts the small ones into a single file.",
+   "body": "A log from a phone with Android 11 settled the case. With the reading code of Android 11 itself the fault appeared at once: the mark that Android 12 needs to find all files is the very mark that Android 11 refuses. Nobody can please both, so the files had to go. 95,580 of them are now 1,679, and the map alone gave up 34,592. Not one was lost, they were all counted.\n## Release notes\n- Fixed: INSTALL_PARSE_FAILED_NOT_APK and Failed to load asset path on Android 11 and older\n- Added: Make_Android_APK.bat for the PC. Drag an APK onto it and get one that every Android from 8 on can open, already signed\n- Changed: every update inside the game on a phone puts the small files into one\n- Changed: the handshake in the budget is drawn anew, larger and with fingers that can be counted\n- Changed: the bands of the budget have smooth edges and end softly before their names\n## Cause\nThe form that version 3.08.02 introduced for Android 12 to 14 cannot be read by Android 11.\n## Good to know\nAn APK made by hand still has too many files for Android 11. Use the tool for it, and do not save its result in another program afterwards.\n## Still open\nThe new package was read with the code of Android 11 and 14 and the game was played from it on a computer. A real phone has not confirmed it yet.",
+   "featured": true,
+   "caption": "The budget, with clean edges.",
+   "version": "3.08.06"
+  },
+  {
    "id": "trees91",
    "links": [],
    "banner": "trees91.jpg",
@@ -10,7 +23,7 @@
    "title": "Science sends its first bill",
    "summary": "Every technology now has a price, and the research room has three trees: Military, Economy and Research. Version 3.08.05 adds eleven new lines with 45 technologies, from synthetic oil to robots.",
    "body": "Until now the laboratories worked for nothing, which no laboratory has ever done. The price follows the income of the country and is paid turn by turn. A country without money goes on at half speed, and its scientists are said to share the coffee.\n## Release notes\n- Added: a price for every technology. It stands under each one that is open and beside the Start button, in all and per turn\n- Added: the Economy tree with Factory Expansion, Automation, Oil Processing, Rubber and Plastics, Civil Construction, Social Housing and State Planning\n- Added: the Research tree with Electronics, Data Networks, Universities and Public Health\n- Added: a choice. From 1962 on a country follows either Mass Production, which earns more, or Batch Production, which makes modern gear cheaper to keep\n- Added: technologies that make research cheaper, buildings cheaper and the population grow faster\n- Changed: Military, Economy and Research stand in large letters at the top of the room\n- Changed: computer countries pay the same prices by the same rules\n## Good to know\nStopping a work gives no money back for what is already done. In older saves every country gets the early boxes of the new lines for free. What the laboratories cost is booked under Research in Economic Command.",
-   "featured": true,
+   "featured": false,
    "caption": "The Economy tree, with prices.",
    "version": "3.08.05"
   },
