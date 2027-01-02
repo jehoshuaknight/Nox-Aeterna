@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "march87",
+   "links": [],
+   "banner": "march87.jpg",
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "title": "American infantry learns to walk again",
+   "summary": "Marching soldiers of the United States, Mexico and two other armies moved with one leg stretched like rubber. Version 3.08.01 repairs their step, and the country screen stops vanishing on phones.",
+   "body": "The fault was one joint. These four soldiers have 24 of them, the walk was made for 23, and everything after the extra one ended up in the wrong place. The left boot paid for it. All four have been remade and watched on the march near Denver, where nobody tripped.\n## Release notes\n- Fixed: American, Mexican and two more infantry models march with both legs\n- Fixed: on phones the country screen no longer disappears or fades when nothing is touched or a country is chosen\n- Fixed: a country tapped on the map is now also the one you play. Its flag next to One player used to stay the old one\n- Changed: countries are chosen in even daylight. The sun no longer follows the camera, so the map is not painted again at every move\n- Changed: the country list stays open, its rows no longer fade at the edge, and the red marks are readable\n## Cause\nTo save battery, phones keep a resting menu as a picture and redraw it about eight times a second. The country screen took each pause for a fresh start and faded in from nothing again.\n## Still open\nThe squeezed picture after leaving the game was repaired in 3.08.00. We are waiting for word from a real phone.",
+   "featured": true,
+   "caption": "An American division on the road to Pueblo.",
+   "version": "3.08.01"
+  },
+  {
    "id": "bar86",
    "links": [],
    "banner": "works86.jpg",
@@ -10,7 +23,7 @@
    "title": "Contracts now build something that pays",
    "summary": "A growth contract used to leave behind a better number for development and a lighter treasury. From version 3.08.00 it leaves a steelworks, a power station or a shipyard, and that pays its owner every turn.",
    "body": "The complaint from players was short: the money was gone and nothing had grown. They were right. In our test game four contracts cost $9.4M. Once all four plants stood they brought in $510K a turn, and the economy of their provinces was about 18 percent larger after ten turns. The treasury ministry has asked for more paper.\n## Release notes\n- Added: every growth contract builds a named works. It pays each turn, for as long as you hold the province\n- Added: the offer states its income, the turns until it is paid back and how much the local economy grows\n- Changed: The Works no longer covers the screen. The list stands on the left, the details on the right and the live map between them. Tap a province to build there\n- Changed: buildings in The Works carry the old icons of the game again\n- Changed: the bottom bar has a new look in the same teal, with the province, its orders, the armies and Next Turn\n- Fixed: the first line of an event or a letter could come out garbled\n- Fixed: on phones the game could come back squeezed after a short visit to another app\n## Cause\nTwo parts of the game borrowed the same scrap paper for measuring text, and one wrote over the other. On phones the game asked for a locked screen side while the phone was still upright, and was given the upright one.\n## Good to know\nAll works together bring at most half of your taxes and production. Whoever takes the province takes the works. Other countries sign these contracts too.\n## Still open\nThe return from another app was repaired from the code and has not been tried on a real phone yet.",
-   "featured": true,
+   "featured": false,
    "caption": "The Works beside the live map, in Cape Town.",
    "version": "3.08.00"
   },

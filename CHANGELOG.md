@@ -1,5 +1,24 @@
 # Changelog
 
+## v3.08.01, 2 January 2027
+
+```
+Project Helios v3.08.01
+
+Fixed
+- Marching American infantry had a stretched, twisted leg. Repaired, and the same fault in Mexico's and two other infantry models.
+- Phone: the country selection disappeared or faded in again and again.
+- A country tapped on the map is now also the one you play. Before, the flag next to "One player" stayed the old one.
+
+Country selection
+- The sun no longer follows the camera. Even daylight everywhere, and the map is not repainted at every move.
+- The country list stays open, rows no longer fade at the edge, the red marks are larger.
+- Pictures behind the leaders are less blocky.
+
+Phone
+- Coming back to the game asks for the wide screen sooner.
+```
+
 ## v3.08.00, 2 January 2027
 
 ```
