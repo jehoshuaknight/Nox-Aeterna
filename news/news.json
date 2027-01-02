@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "clean99",
+   "links": [],
+   "banner": "clean99.jpg",
+   "category": "Mechanics",
+   "date": "2027-01-03",
+   "title": "The engine gets a bigger hall",
+   "summary": "Version 3.09.00 raises the limits of the game itself. There is room for up to a thousand units on the screen, and the map keeps far more of the land it has painted.",
+   "body": "Until now at most 84 figures could stand on the map, and no more than seven in each part of the screen. The others waited behind their counters until a turn made room. In a test with an army in every province, the same view of Germany went from 28 figures to 59. Nobody had to be recruited for it.\n## Release notes\n- Added: room for 200, 450, 750 or 1,000 figures, by the model quality you choose. Figures of one kind are sent to the graphics chip together\n- Added: the memory for painted land and models grows with the device. On a second trip round the world about half as much had to be painted again\n- Added: Settings let you choose whose armies get a figure. This replaces the switch that took figures away by itself\n- Changed: tanks, lorries and carriers are about 40 percent smaller, soldiers keep their size (iris)\n- Changed: armies standing close together step aside instead of hiding each other\n- Fixed: the gold outline of a pressed province slid away from its borders when zoomed in (iris)\n- Fixed: figures whose model was still loading stayed away until something moved on the map\n- Changed: a phone that refuses an update now says why (Breaux, Leon Trotsky)\n## Still open\nThe next stages give turns more processor cores and bring a native core for computers and phones. Speed on real phones has not been measured here.",
+   "featured": true,
+   "caption": "A test with an army in every province.",
+   "version": "3.09.00"
+  },
+  {
    "id": "clean98",
    "links": [],
    "banner": "clean98.jpg",
@@ -10,7 +23,7 @@
    "title": "Black squares on the globe are now looked for",
    "summary": "Stalkerz sent a picture of a planet with holes in the country selection. The game now checks the land it has painted, and paints it again where nothing arrived.",
    "body": "The land of the globe is painted in squares and kept. Until now a square counted as finished because the order had been given. On some devices nothing came of it, and the Atlantic went missing together with both its coasts.\n## Release notes\n- Fixed: black squares on the globe disappear by themselves, in the country selection and in a campaign (Stalkerz)\n- Added: an empty square is painted again in a simpler way. If that fails as well, the globe changes to a painter that keeps nothing\n- Added: the log names the device and the square\n## Cause\nThe picture was repeated here by emptying squares on purpose. Why the device loses them is not known yet.\n## Please report\nIf a square stays black for more than a few seconds, send the file from Bug report and the name of your phone.",
-   "featured": true,
+   "featured": false,
    "caption": "The globe of the country selection, complete.",
    "version": "3.08.12"
   },

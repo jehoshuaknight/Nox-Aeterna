@@ -1,5 +1,27 @@
 # Changelog
 
+## v3.09.00, 3 January 2027
+
+```
+Engine, stage 1 and 2 (nothing was removed or simplified)
+- Units: room for 200, 450, 750 or 1,000 figures on the screen, by "Model quality" (was 12, 28, 54, 84, and 2 to 7 in each part of the screen). Figures of the same kind are drawn together. Devices that cannot do that draw them as before.
+- Map memory: the painted land that is kept grows with the device (was 72 MB on most). A second trip round the world repaints about half as much.
+- Model memory grows with the device as well.
+- New in Settings: "3D units for": every army, mine with allies and enemies, or only mine. It replaces "Adaptive military rendering", which took units away by itself.
+
+Units
+- Tanks, lorries and carriers are about 40% smaller. Soldiers keep their size. (iris)
+- Armies close together step aside instead of hiding each other.
+- Fixed: units whose model was still loading stayed hidden until something moved or a turn ended.
+
+Map
+- Fixed: the gold outline of a pressed province slid away from its borders when zoomed in. (iris)
+
+Updates on phones
+- "Not installed" now says why: window closed, Play Protect, unverified developer, or Android's own words. (Breaux, Leon Trotsky)
+- The permission to install apps is asked for before the work, not in the middle of it.
+```
+
 ## v3.08.12, 3 January 2027
 
 ```
