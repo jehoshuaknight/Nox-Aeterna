@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "clean94",
+   "links": [],
+   "banner": "clean94.jpg",
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "title": "The old war stays in the old game",
+   "summary": "A new campaign could open at DEFCON 1, with the fallout and the panic of the one before it. Version 3.08.08 starts every game clean. Four faults were reported by ?????????.",
+   "body": "The list arrived on Discord, short and numbered. Point one: whoever backed the winner of a proxy war was given a defensive pact with him, and with it all his other wars. Several respectable countries found themselves at the front against Russian warlords they could not have found on a map.\n## Release notes\n- Fixed: DEFCON, world tension, the United Nations, markets and old headlines no longer carry over into a new game\n- Fixed: the stability of the provinces no longer counts the fallout of the last game\n- Fixed: the siren stops in the main menu and when a new game begins\n- Fixed: backing a side no longer brings a defensive pact. The winner signs a non-aggression pact, and the right of passage and the trade stay. Pacts of that kind in running games are changed as well\n- Fixed: the bar at the top with research, production and the armies disappeared when Window Style was changed in the settings. It now stays with both styles\n- Changed: the rain behind the desk is painted more cheaply on devices that cannot keep up. The room itself stays as sharp as before\n## Cause\nOnly loading a save cleared those systems. Starting a new game cleared six of them and forgot the rest.\n## Still open\nThe rain was measured on a computer without a graphics card. How much it helps on a real phone is for its owner to say.",
+   "featured": true,
+   "caption": "First turn, DEFCON 5.",
+   "version": "3.08.08"
+  },
+  {
    "id": "pack92",
    "links": [],
    "banner": "pack92.jpg",
@@ -10,7 +23,7 @@
    "title": "Ninety thousand files move into one drawer",
    "summary": "Android 11 and older can see only 65,535 files of an app. Helios has more than 90,000, so those phones called it no app at all. Version 3.08.06 puts the small ones into a single file.",
    "body": "A log from a phone with Android 11 settled the case. With the reading code of Android 11 itself the fault appeared at once: the mark that Android 12 needs to find all files is the very mark that Android 11 refuses. Nobody can please both, so the files had to go. 95,580 of them are now 1,679, and the map alone gave up 34,592. Not one was lost, they were all counted.\n## Release notes\n- Fixed: INSTALL_PARSE_FAILED_NOT_APK and Failed to load asset path on Android 11 and older\n- Added: Make_Android_APK.bat for the PC. Drag an APK onto it and get one that every Android from 8 on can open, already signed\n- Changed: every update inside the game on a phone puts the small files into one\n- Changed: the handshake in the budget is drawn anew, larger and with fingers that can be counted\n- Changed: the bands of the budget have smooth edges and end softly before their names\n## Cause\nThe form that version 3.08.02 introduced for Android 12 to 14 cannot be read by Android 11.\n## Good to know\nAn APK made by hand still has too many files for Android 11. Use the tool for it, and do not save its result in another program afterwards.\n## Still open\nThe new package was read with the code of Android 11 and 14 and the game was played from it on a computer. A real phone has not confirmed it yet.",
-   "featured": true,
+   "featured": false,
    "caption": "The budget, with clean edges.",
    "version": "3.08.06"
   },

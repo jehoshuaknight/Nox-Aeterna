@@ -1,5 +1,19 @@
 # Changelog
 
+## v3.08.08, 2 January 2027
+
+```
+Top bar
+- The bar with research, production, armies and menu is back. It vanished when "Window Style" in Settings was changed. It now stays with both styles.
+
+Reported by ?????????
+- Backing a side in a proxy war no longer gives a defensive pact that drags you into the winner's other wars. You get a non-aggression pact, passage and trade. Running games are fixed too.
+- DEFCON, tension, UN, markets, old headlines and nuked cities no longer carry over into a new game.
+- Province stability no longer counts the fallout of the last game.
+- The siren stops in the main menu and at the start of a new game.
+- The rain behind the desk costs less on slow devices. The room stays sharp.
+```
+
 ## v3.08.07, 2 January 2027
 
 ```
