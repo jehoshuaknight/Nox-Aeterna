@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "bar86",
+   "links": [],
+   "banner": "works86.jpg",
+   "category": "Updates",
+   "date": "2027-01-02",
+   "title": "Contracts now build something that pays",
+   "summary": "A growth contract used to leave behind a better number for development and a lighter treasury. From version 3.08.00 it leaves a steelworks, a power station or a shipyard, and that pays its owner every turn.",
+   "body": "The complaint from players was short: the money was gone and nothing had grown. They were right. In our test game four contracts cost $9.4M. Once all four plants stood they brought in $510K a turn, and the economy of their provinces was about 18 percent larger after ten turns. The treasury ministry has asked for more paper.\n## Release notes\n- Added: every growth contract builds a named works. It pays each turn, for as long as you hold the province\n- Added: the offer states its income, the turns until it is paid back and how much the local economy grows\n- Changed: The Works no longer covers the screen. The list stands on the left, the details on the right and the live map between them. Tap a province to build there\n- Changed: buildings in The Works carry the old icons of the game again\n- Changed: the bottom bar has a new look in the same teal, with the province, its orders, the armies and Next Turn\n- Fixed: the first line of an event or a letter could come out garbled\n- Fixed: on phones the game could come back squeezed after a short visit to another app\n## Cause\nTwo parts of the game borrowed the same scrap paper for measuring text, and one wrote over the other. On phones the game asked for a locked screen side while the phone was still upright, and was given the upright one.\n## Good to know\nAll works together bring at most half of your taxes and production. Whoever takes the province takes the works. Other countries sign these contracts too.\n## Still open\nThe return from another app was repaired from the code and has not been tried on a real phone yet.",
+   "featured": true,
+   "caption": "The Works beside the live map, in Cape Town.",
+   "version": "3.08.00"
+  },
+  {
    "id": "zip85",
    "links": [],
    "banner": "peace83.jpg",
@@ -10,7 +23,7 @@
    "title": "Phone updater learns to count past 65,535",
    "summary": "Every phone update ended with the words zip64 is not supported. The game has more files than the old zip format can list, and the installer knew only the old one. Version 3.07.01 teaches it the larger format.",
    "body": "The download itself was never the problem this time. It arrived complete, and was then turned away at the last door by an installer that could count to 65,535 and no further. Helios passed that number some time ago.\n## Release notes\n- Fixed: phones with a large APK can build and sign the update inside the game\n- Fixed: the note Printed copy no longer runs into the word Community\n## Cause\nAndroid does not accept the newer signature on an APK with more than 65,535 files. Such an APK now gets the older signature, the same kind that an app editor gives it.\n## Good to know\nPhones on 3.07.00 or older need this version put in by hand once, because the old installer cannot load its own repair. INSTALL.txt explains the short way.",
-   "featured": true,
+   "featured": false,
    "caption": "From the archive: provinces at night.",
    "version": "3.07.01"
   },

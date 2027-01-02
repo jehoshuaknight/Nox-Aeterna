@@ -1,5 +1,31 @@
 # Changelog
 
+## v3.08.00, 2 January 2027
+
+```
+Project Helios v3.08.00
+
+Contracts
+- Every growth contract now builds a works: steelworks, power station, shipyard and more. It pays money every turn for as long as you hold the province.
+- The economy of the provinces around it really grows, by 5 to 14 percent, and development comes on top.
+- Each offer says what it brings every turn and after how many turns it is paid back.
+- Economic Command shows "Our works" with the income of each one. The treasury forecast counts it.
+- Limit: all works together bring at most half of your taxes and production. Whoever takes the province takes the works. Other countries use the same rules.
+
+The Works
+- No longer fullscreen. List on the left, live map in the middle, details on the right.
+- Tap one of your provinces on the map to build there. The map can be moved and zoomed as usual.
+- The old building icons are back.
+
+Bottom bar
+- New look for the province panel, Move, Mobilize, Build, Move To, Armies, terrain and Next Turn. Same teal.
+- "More" is now called "Build".
+
+Fixed
+- The first line of an event or a letter could be garbled.
+- Phone: the game could be squeezed upright after leaving it for a moment.
+```
+
 ## v3.07.01, 2 January 2027
 
 ```
