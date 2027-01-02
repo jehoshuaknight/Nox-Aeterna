@@ -2,10 +2,23 @@
  "format": 1,
  "articles": [
   {
+   "id": "parcel82",
+   "links": [],
+   "banner": "parcel82.jpg",
+   "featured": true,
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "version": "3.06.01",
+   "title": "The post office buys a second horse",
+   "summary": "An update used to travel as one enormous parcel on one cart. If the cart lost a wheel, the game said the download broke off. Now it travels in small boxes, and a computer orders only what is new.",
+   "body": "## One cart, one wheel\nFor weeks the same sentence stood at the foot of the menu: the download broke off. People sat in front of the screen, touched nothing, and read it again. One connection had to hold for more than three hundred megabytes, and mobile networks are not known for their patience.\n## Small boxes\nThe file now comes in pieces of four megabytes, up to three at a time. If one is lost on the road, only the rest of that one is sent for again. A line that hangs is hung up and dialled anew. The menu says why it is waiting, and it goes on by itself.\nClose the game in the middle of it, or let the battery run out, and the next start picks up where the last one stopped. Only Stop means stop.\n## Why carry the furniture twice\nBetween two versions most of the game stays as it was. A computer now compares the new file with the one it is running and loads only the difference. In our test between two neighbouring builds that was under three megabytes instead of three hundred and sixty.\nEvery block is then checked against its own sum, and the whole file against the one on GitHub. We spoiled three places on purpose. It found all three and sent for those alone.\n## Install and restart\nOn a computer the last step is one click. The new version starts and the old one closes. The old file stays in the folder, in case you miss it. Phones keep their screen on while they load, and ask you once before they install, because Android insists on it.",
+   "caption": "The foot of the menu, with a very bad line."
+  },
+  {
    "id": "deals81",
    "links": [],
    "banner": "deals81.jpg",
-   "featured": true,
+   "featured": false,
    "category": "Mechanics",
    "date": "2027-01-02",
    "version": "3.06.00",

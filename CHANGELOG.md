@@ -1,5 +1,34 @@
 # Changelog
 
+## v3.06.01
+
+```
+Project Helios v3.06.01
+
+The updater, built anew for Windows and Android.
+
+Why it kept saying the download broke off
+- The newest release on GitHub is still 3.03.05: a 346 MB file, loaded over one single connection by the old updater. One short break and it gave up. The fixes made since then were never in a published release, so nobody had them.
+
+Downloading (Windows and Android)
+- The file comes in pieces of 4 MB, up to three at a time. A broken piece goes on from where it stopped, not from the start.
+- A break is never the end any more. It tries again by itself, with a new address from GitHub if the old one has run out, until you press Stop.
+- A line that hangs without an answer is cut after 12 seconds and opened again.
+- If you close the game, or the phone closes it, the next start goes on with the download by itself.
+- The menu shows megabytes, speed and the reason while it waits.
+- Networks that do not allow pieces still get the file in one go.
+- If a release has no file for your system, it says so, instead of "Invalid update information".
+
+Windows
+- Only what has changed is loaded. The rest comes from the version you are running.
+- Every block of 256 KB is checked. A damaged one is loaded again by itself. The whole file is checked against the SHA-256 on GitHub.
+- "Install and restart": the new version starts and the old one closes. The old file stays in your folder. If that does not work, Play_Helios.bat does it at the next start, as before.
+
+Android
+- The screen stays on while the update loads and is prepared.
+- The small update file (about 13 MB) stays as it was. Android still asks you once before it installs.
+```
+
 ## v3.06.00, 2 January 2027
 
 ```
