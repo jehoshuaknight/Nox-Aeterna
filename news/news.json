@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "old89",
+   "links": [],
+   "banner": "old89.jpg",
+   "category": "Updates",
+   "date": "2027-01-02",
+   "title": "The old icons return to work",
+   "summary": "The Works and the bottom bar use the original icons of the game again, from the wrench to the recruiting sign. Version 3.08.03 also removes a menu page that said everything twice.",
+   "body": "The brass signs in The Works lasted one day. Players wanted the ones they know, and the old drawings were still in the archive: the helmet, the truck, the anchor and a pair of festival glasses that had not been emptied. They have been redrawn larger from the same pictures, so they stay sharp on a phone.\n## Release notes\n- Changed: every sign in The Works is an original one, on all six pages and under Mobilize\n- Changed: the bottom bar shows the original signs for Move, Mobilize, Build, Move To and all province figures\n- Changed: Back from New Game, Load Game and Achievements leads straight to the main menu\n- Removed: the page in between, which repeated New Game, Continue, Load Game, Tutorial and Achievements\n## Good to know\nChoosing another map and Age of Civilizations are still there, under Other Modes.",
+   "featured": true,
+   "caption": "Mobilize, with its old signs.",
+   "version": "3.08.03"
+  },
+  {
    "id": "limit88",
    "links": [],
    "banner": "peace83.jpg",
@@ -10,7 +23,7 @@
    "title": "Android stopped counting at 65,535",
    "summary": "Phone updates arrived complete and were then refused with the words failed to collect certificates. Version 3.08.02 changes one field at the end of the package, and Android now finds every file.",
    "body": "The updater had learned to write packages with more than 65,535 files. Android reads them too, but asks for the true number in only two places, and ours was marked in a third. It counted to 65,535, could not find the next file on the list and sent the whole delivery back. This time the package was tested with the reading code of Android 14 itself.\n## Release notes\n- Fixed: phone updates no longer end with NO_CERTIFICATES\n- Fixed: phones with Android 11 or older get a form of the package they can read\n- Changed: when Android refuses an update, the reason is short enough to read\n## Good to know\nPhones on 3.08.01 or older need this version put in by hand once, because their installer makes the faulty package. INSTALL.txt explains the short way.\n## Still open\nThe new package has been read and checked on a computer. The first real phone has the last word.",
-   "featured": true,
+   "featured": false,
    "caption": "From the archive: provinces at night.",
    "version": "3.08.02"
   },

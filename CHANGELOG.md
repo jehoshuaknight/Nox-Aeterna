@@ -1,5 +1,24 @@
 # Changelog
 
+## v3.08.03, 2 January 2027
+
+```
+Project Helios v3.08.03
+
+The Works
+- All icons are the game's old ones: the tabs, Build, Special, Decrees, Army, Land, Mobilize, Reinforce, Regroup, Disband and Production.
+- Mobilize shows the old signs for infantry, motorized, mechanized, armored, artillery, marine, mountain and airborne.
+
+Bottom bar
+- Old icons for Move, Mobilize, Build, Move To, Reinforce all, Armies and the province figures. The face for happiness changes with the mood again.
+
+Main menu
+- Removed the extra page with New Game, Continue Game, Load Game, Tutorial and Achievements. Back now leads straight to the main menu.
+- "Other Modes" keeps only what the main menu does not have: choosing a map and Age of Civilizations.
+
+Phones on 3.08.01 or older need this version put in by hand once (see INSTALL.txt). From 3.08.02 on, updates load inside the game.
+```
+
 ## v3.08.02, 2 January 2027
 
 ```
