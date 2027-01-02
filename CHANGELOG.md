@@ -1,6 +1,6 @@
 # Changelog
 
-## v3.06.01
+## v3.06.01, 2 January 2027
 
 ```
 Project Helios v3.06.01
