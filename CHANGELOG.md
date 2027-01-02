@@ -1,5 +1,41 @@
 # Changelog
 
+## v3.07.00, 2 January 2027
+
+```
+Project Helios v3.07.00
+
+The Works, the Workshop and three new icons.
+
+The Works (Build and Recruit, one window)
+- Build: every building with level, price, effect and what it needs. Special holds the reactor, silos, airport, bunker, hospital, ABM site, chemical plant and bio lab. Decrees, Army and Land keep every order of the old menu.
+- Mobilize: all kinds of divisions with picture, equipment, attack, defence and quality. Order up to ten at once. The page says how many you can equip and what is missing.
+- Reinforce: fills the gaps of all divisions. You set how much money it may cost.
+- Regroup: mark several divisions and send them to one province together.
+- Disband: choose a province and how many soldiers go home.
+- Production: equipment made every turn, what is in the depots, and when there is enough for the next division.
+- Tearing down and disbanding ask for a second tap.
+- "Change" closes the window and waits for the province you tap next.
+- It opens from the Build, Recruit and Disband buttons of a province and from the two army tabs of the war window. The tutorial still uses the old menus.
+
+The Workshop (Scenario Editor in the main menu)
+- Eleven subjects on the right: Scenarios, Events, Map, Countries, Flags, Leaders, Generals and agents, Unions, Cities, Colours and packages, Sounds and ribbons. Your own work is listed on the left.
+- It replaces the two old lists. Every editor of both lists can still be reached, and you come back to the page you left.
+- Events opens the Event Studio with the scenario you pick. Flags opens the flag of a country directly.
+- New: Share packs one scenario into a zip file and asks where to save it. Import takes such a file in, after checking that it is complete and made for the same map. A scenario you already have is never written over.
+- Deleting a union asks for a second tap.
+
+Icons
+- Gavel, gold bars and handshake drawn again. 19 new ones for the two windows.
+
+Fixed
+- A division no longer shows soldiers who were sent home.
+- Back or Escape in Economic Command, Statistics and The Works closes only that window. Before, the game menu opened as well.
+
+Known
+- The sheets behind the Workshop (one country, one leader, one union ...) keep their old look.
+```
+
 ## v3.06.02, 2 January 2027
 
 ```

@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "works84",
+   "links": [],
+   "banner": "works84.jpg",
+   "category": "Mechanics",
+   "date": "2027-01-02",
+   "title": "A new Workshop, and orders from one desk",
+   "summary": "Every editor of the game now stands in one room, and building, training and sending soldiers home is done on a single page. Version 3.07.00 replaces two of the oldest screens in the game.",
+   "body": "Until now the editors were two long grey lists, and nobody could say with certainty which of them held the cities. The Workshop puts eleven subjects on the right and your own work on the left. The Works does the same for the war effort: choose a tank, choose a number, and the page tells you what is missing before the treasury does.\n## Release notes\n- Added: the Workshop, with scenarios, events, map, countries, flags, leaders, generals, unions, cities, colours and sounds\n- Added: Share and Import. A scenario becomes one file that a friend can open in the same place\n- Added: The Works, with pages for Build, Mobilize, Reinforce, Regroup, Disband and Production\n- Added: up to ten divisions with one order, and the exact equipment that is missing for more\n- Changed: buildings show level, price and effect on one page. Tearing down and disbanding ask for a second tap\n- Changed: Regroup sends several divisions to one province at once\n- Changed: events can be opened straight from the list of scenarios\n- Changed: new icons for orders, metal and contracts\n- Fixed: divisions no longer show soldiers who have already been sent home\n- Fixed: Back or Escape closes the Economy, Statistics and The Works without opening the game menu as well\n## Good to know\nA tap on Change closes the page and waits for the province you tap next. An imported scenario must be made for the same map, and one you already have is never written over.\n## Still open\n- The sheets behind the Workshop, such as the editor for one country, keep their old look for now",
+   "featured": true,
+   "caption": "The Workshop with the list of scenarios.",
+   "version": "3.07.00"
+  },
+  {
    "id": "peace83",
    "links": [],
    "banner": "peace83.jpg",
@@ -10,7 +23,7 @@
    "title": "Burgundy must hand back the land it kept",
    "summary": "A peace settlement with the French State no longer leaves Burgundy in possession of French provinces. Version 3.06.02 corrects the treaty and three other faults reported by the player ?????????.",
    "body": "The complaint was short: whenever Burgundy ends its invasion, a chunk of land is not given back. Our test confirmed it. In a staged war 41 French provinces stayed under Burgundian rule after the white peace. With the new version the number is zero, and Burgundy keeps only the 36 provinces that the story awards it.\n## Release notes\n- Fixed: a white peace in a story event now returns occupied provinces to their rightful owner, on both sides\n- Fixed: provinces marked in Sized Province, for a new vassal or in the event editor light up at the moment of the tap\n- Fixed: alliances founded by story events carry a proper name, such as Einheitspakt or West African Alliance, or join the one that already exists\n- Checked: the country list in Sized Province opens with real countries, repaired in 3.03.04\n## Cause\nThe event ended the war but never mentioned the land. Moments later the map recorded the occupier as its lawful owner, so the loss became permanent.\nThe marked provinces pulsed in the colour of the ground itself. Every pulse sent them back to the map painter, and he was never finished.\nThe random alliances came from the story. In 145 places it joins two countries without naming their alliance, and the game drew a name from a hat. It looked like the work of the computer, even with computer alliances switched off.\n## Still open\n- Land already lost in an older save does not come back by itself",
-   "featured": true,
+   "featured": false,
    "caption": "Three provinces marked in Sized Province, half a second after the last tap.",
    "version": "3.06.02"
   },
