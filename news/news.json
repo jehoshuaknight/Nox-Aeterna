@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "clean97",
+   "links": [],
+   "banner": "clean97.jpg",
+   "category": "Interface",
+   "date": "2027-01-02",
+   "title": "The old icons, without the rough edges",
+   "summary": "The signs at the bottom of the map are the familiar ones, drawn cleanly. They stay sharp on a large screen.",
+   "body": "Several new sets were drawn and sent home the same evening. One was too plain, one was too polished. The old ones had done nothing wrong except being small, so they were cleaned and given their places back.\n## Release notes\n- Changed: clean versions of the icons for People, Growth, Stability, Unrest, Output, Development, Happiness and Value\n- Changed: the same for Move, Mobilize, Build, Move To, Next Turn and Armies, also in The Works\n- Changed: vassals have a shield with a crown in Economic Command",
+   "featured": true,
+   "caption": "The bottom of the map with the clean icons.",
+   "version": "3.08.11"
+  },
+  {
    "id": "clean96",
    "links": [],
    "banner": "clean95.jpg",
@@ -10,7 +23,7 @@
    "title": "The turn no longer waits for the treasury",
    "summary": "Helios could stop answering when a turn was worked out while the economy window was open. Version 3.08.10 ends that.",
    "body": "Two offices stood at the same door. The turn held the list of contracts and waited for the picture, the picture waited for the list of contracts. Both were polite, and neither moved again. Windows finally asked whether the program should be closed.\n## Release notes\n- Fixed: the game froze for good when a turn was worked out while the economy window was open\n- Fixed: other lists that a turn can hold are protected in the same way\n## Cause\nThe work of a turn pauses for moments so that the picture stays smooth. It knew nine lists it must never hold while it pauses. The contracts came later and were not among them.\n## Good to know\nThe fault came with the new contracts in version 3.06.00. It needed the right moment, so most turns went well.",
-   "featured": true,
+   "featured": false,
    "caption": "From the last issue: the leaders of France.",
    "version": "3.08.10"
   },

@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.08.11, 2 January 2027
+
+```
+Icons
+- Changed: clean, sharp versions of the old icons for People, Growth, Stability, Unrest, Output, Development, Happiness and Value.
+- Changed: the same for Move, Mobilize, Build, Move To, Next Turn and Armies, also in The Works.
+- Changed: vassals have a shield with a crown in Economic Command.
+```
+
 ## v3.08.10, 2 January 2027
 
 ```
