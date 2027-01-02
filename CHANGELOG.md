@@ -1,5 +1,20 @@
 # Changelog
 
+## v3.08.02, 2 January 2027
+
+```
+Project Helios v3.08.02
+
+Fixed
+- Phone: "Android refused: INSTALL_PARSE_FAILED_NO_CERTIFICATES". The package held more than 65,535 files, and Android 12 to 14 stopped reading at that number. The package now says its true number of files where Android looks for it.
+- Phone: Android 11 and older get a form of the package they can read.
+- Phone: when Android refuses an update, the reason is shown short enough to read.
+
+Important for phones
+- This version has to be put in by hand once. The faulty installer is part of 3.08.01 and older, so it cannot load its own repair. See INSTALL.txt, "The short way".
+- Nothing else changed since 3.08.01.
+```
+
 ## v3.08.01, 2 January 2027
 
 ```

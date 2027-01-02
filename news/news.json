@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "limit88",
+   "links": [],
+   "banner": "peace83.jpg",
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "title": "Android stopped counting at 65,535",
+   "summary": "Phone updates arrived complete and were then refused with the words failed to collect certificates. Version 3.08.02 changes one field at the end of the package, and Android now finds every file.",
+   "body": "The updater had learned to write packages with more than 65,535 files. Android reads them too, but asks for the true number in only two places, and ours was marked in a third. It counted to 65,535, could not find the next file on the list and sent the whole delivery back. This time the package was tested with the reading code of Android 14 itself.\n## Release notes\n- Fixed: phone updates no longer end with NO_CERTIFICATES\n- Fixed: phones with Android 11 or older get a form of the package they can read\n- Changed: when Android refuses an update, the reason is short enough to read\n## Good to know\nPhones on 3.08.01 or older need this version put in by hand once, because their installer makes the faulty package. INSTALL.txt explains the short way.\n## Still open\nThe new package has been read and checked on a computer. The first real phone has the last word.",
+   "featured": true,
+   "caption": "From the archive: provinces at night.",
+   "version": "3.08.02"
+  },
+  {
    "id": "march87",
    "links": [],
    "banner": "march87.jpg",
@@ -10,7 +23,7 @@
    "title": "American infantry learns to walk again",
    "summary": "Marching soldiers of the United States, Mexico and two other armies moved with one leg stretched like rubber. Version 3.08.01 repairs their step, and the country screen stops vanishing on phones.",
    "body": "The fault was one joint. These four soldiers have 24 of them, the walk was made for 23, and everything after the extra one ended up in the wrong place. The left boot paid for it. All four have been remade and watched on the march near Denver, where nobody tripped.\n## Release notes\n- Fixed: American, Mexican and two more infantry models march with both legs\n- Fixed: on phones the country screen no longer disappears or fades when nothing is touched or a country is chosen\n- Fixed: a country tapped on the map is now also the one you play. Its flag next to One player used to stay the old one\n- Changed: countries are chosen in even daylight. The sun no longer follows the camera, so the map is not painted again at every move\n- Changed: the country list stays open, its rows no longer fade at the edge, and the red marks are readable\n## Cause\nTo save battery, phones keep a resting menu as a picture and redraw it about eight times a second. The country screen took each pause for a fresh start and faded in from nothing again.\n## Still open\nThe squeezed picture after leaving the game was repaired in 3.08.00. We are waiting for word from a real phone.",
-   "featured": true,
+   "featured": false,
    "caption": "An American division on the road to Pueblo.",
    "version": "3.08.01"
   },
