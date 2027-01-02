@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "trees91",
+   "links": [],
+   "banner": "trees91.jpg",
+   "category": "Mechanics",
+   "date": "2027-01-02",
+   "title": "Science sends its first bill",
+   "summary": "Every technology now has a price, and the research room has three trees: Military, Economy and Research. Version 3.08.05 adds eleven new lines with 45 technologies, from synthetic oil to robots.",
+   "body": "Until now the laboratories worked for nothing, which no laboratory has ever done. The price follows the income of the country and is paid turn by turn. A country without money goes on at half speed, and its scientists are said to share the coffee.\n## Release notes\n- Added: a price for every technology. It stands under each one that is open and beside the Start button, in all and per turn\n- Added: the Economy tree with Factory Expansion, Automation, Oil Processing, Rubber and Plastics, Civil Construction, Social Housing and State Planning\n- Added: the Research tree with Electronics, Data Networks, Universities and Public Health\n- Added: a choice. From 1962 on a country follows either Mass Production, which earns more, or Batch Production, which makes modern gear cheaper to keep\n- Added: technologies that make research cheaper, buildings cheaper and the population grow faster\n- Changed: Military, Economy and Research stand in large letters at the top of the room\n- Changed: computer countries pay the same prices by the same rules\n## Good to know\nStopping a work gives no money back for what is already done. In older saves every country gets the early boxes of the new lines for free. What the laboratories cost is booked under Research in Economic Command.",
+   "featured": true,
+   "caption": "The Economy tree, with prices.",
+   "version": "3.08.05"
+  },
+  {
    "id": "reload90",
    "links": [],
    "banner": "reload90.jpg",
@@ -10,7 +23,7 @@
    "title": "The phone is asked before it is handed a gigabyte",
    "summary": "Some phones loaded an update and then reported a problem parsing the package. Version 3.08.04 first shows Android a small sample of the package and builds the large one only in a form that Android can read.",
    "body": "The sample weighs about 22 megabytes and has the same table of contents as the real thing, 91,000 entries long. The phone reads it the way a landlord reads a contract: the first page carefully, the rest on trust. If it says no, the next form is offered. A new button, Reload the game, then takes care of the rest.\n## Release notes\n- Added: Reload the game, a large button in the main menu as soon as an update is loaded. On a PC the game restarts by itself, on a phone Android asks once\n- Added: Later, which leaves the update waiting at the foot of the menu\n- Changed: phones test the form of the package with Android before the update is put together\n- Changed: after a refusal the next attempt starts with another form\n- Changed: the bug report names the forms that were tested and what Android answered\n## Still open\nThe message about parsing was seen on a real phone and could not be repeated on a computer. Its exact cause is not proven yet.\n## Good to know\nThe installer that runs is always the one of the version already on the phone. If the update to 3.08.04 is refused, put it in by hand once. INSTALL.txt explains the short way.",
-   "featured": true,
+   "featured": false,
    "caption": "Loaded, and one button away.",
    "version": "3.08.04"
   },

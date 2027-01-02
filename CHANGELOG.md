@@ -1,5 +1,22 @@
 # Changelog
 
+## v3.08.05, 2 January 2027
+
+```
+Research costs money
+- Every technology has a price. It stands under each open one and beside "Start research": in all, and per turn.
+- The price follows your country's income. It is paid turn by turn, and booked under Research in Economic Command.
+- No money? The work goes on at half speed. Computer countries pay by the same rules.
+
+Three trees: Military, Economy, Research
+- Economy: new lines Factory Expansion, Automation, Oil Processing, Rubber & Plastics, Civil Construction, Social Housing, State Planning.
+- Research: new lines Electronics, Data Networks, Universities, Public Health.
+- New effects: cheaper research, cheaper buildings, faster population growth.
+- From 1962 on you choose one: Mass Production (more income) or Batch Production (modern gear costs less to keep).
+
+Old saves work. Every country gets the early boxes of the new lines.
+```
+
 ## v3.08.04, 2 January 2027
 
 ```
