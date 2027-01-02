@@ -1,5 +1,28 @@
 # Changelog
 
+## v3.06.02, 2 January 2027
+
+```
+Project Helios v3.06.02
+
+Player reports of 1 January (?????????) and a new style for the newspaper.
+
+Fixed
+- White peace: when a story event ends a war with a white peace, occupied land goes back to its rightful owner, on both sides. Burgundy used to keep every French province that was not on the event's own list, and the map then wrote Burgundy down as the lawful owner. In a test war 41 provinces stayed with Burgundy before, none now. Land the event hands over on purpose stays handed over.
+- Marking provinces: provinces marked in Sized Province, for a new vassal or in the event editor light up in the picture of the tap, on the globe, the relief map and phones. Before, they pulsed in the colour of the ground, so the map was painted again without end.
+- "Random" alliances: in 145 places the story joins two countries that are in no alliance and gives no name, and the game drew a random one. Now they carry the name the story uses elsewhere (Einheitspakt, West African Alliance, Pan-African Liberation Front ...), or join that alliance if it exists.
+
+Checked again
+- Sized Province: the country list shows real countries and a tap selects one (repaired in 3.03.04).
+- Computer countries do not found or join alliances by themselves while the switch is off. Events of the story still can.
+
+Newspaper
+- All 34 articles rewritten: a news headline, a short report, then formal release notes (Added, Changed, Fixed), the cause and what is still open.
+
+Known
+- Land already lost in an older save does not come back by itself.
+```
+
 ## v3.06.01, 2 January 2027
 
 ```
