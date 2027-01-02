@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.08.07, 2 January 2027
+
+```
+- New handshake icon (two gripping hands) for vassals, tribute and pacts.
+- Everything from v3.08.06, with the Android 11 fix and Make_Android_APK.bat, is in it.
+```
+
 ## v3.08.06, 2 January 2027
 
 ```
