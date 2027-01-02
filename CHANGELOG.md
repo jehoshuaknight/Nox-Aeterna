@@ -1,5 +1,29 @@
 # Changelog
 
+## v3.08.09, 2 January 2027
+
+```
+Workshop
+- Leaders, generals, agents, astronauts, countries, flags and unions are galleries with pictures, no longer lists. Letters A to Z on the side.
+- The search answers with every letter you type, by name or by country. The lag is gone: the files are read once, not again for every search.
+- New editors for leaders, generals, agents, astronauts, countries, flags, service ribbons and unions. Portraits, patterns, symbols and countries are chosen from pictures. Symbols are moved by pulling them on the flag.
+- "Countries of the game" can be opened from the Workshop (colour and ribbon).
+
+German civil war
+- Norwegen and Niederlande take no side and join no alliance. In running games they leave and make peace.
+
+Diplomacy and economy
+- AI countries no longer offer defensive pacts, non-aggression pacts or guarantees. You can still ask them.
+- Economic policy Growth: up to 9 growth contracts and 5 construction orders on offer, 12 contracts at once (was 4, 3 and 8).
+
+Country window
+- 35% of the screen instead of 45%, larger text, no gap on the left, buttons in line.
+- No remains of Chinese letters behind "National Spirits" and "Regional Orgs".
+
+Updater
+- Once the new version has started, it deletes the older Helios versions in the game folder and what their downloads left in helios_update. Only files with the exact release names; saves and other files stay.
+```
+
 ## v3.08.08, 2 January 2027
 
 ```

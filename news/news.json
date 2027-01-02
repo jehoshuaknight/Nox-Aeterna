@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "clean95",
+   "links": [],
+   "banner": "clean95.jpg",
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "title": "Two neutral neighbours stay neutral",
+   "summary": "Norwegen and Niederlande no longer join the German civil war. Version 3.08.09 also turns the lists of the Workshop into galleries and cuts the country window down to a third of the screen.",
+   "body": "For months both countries were set free on the day Hitler died, and were at war again by the evening. Nobody had asked them. A second treaty, written by another part of the game, had bound them to one of the four successors before the ink of the first was dry.\n## Release notes\n- Fixed: Norwegen and Niederlande take no side in the German civil war and join no alliance while it lasts. In running games they leave and make peace\n- Fixed: the country window stood to the right of its place, and its rows did not. It now begins at the edge of the screen\n- Changed: that window takes 35 percent of the width instead of 45, with larger words\n- Changed: leaders, generals, agents, countries, flags and unions are shown as pictures. The search answers with every letter\n- Added: new editors for people, countries, flags, service ribbons and unions\n- Changed: computer countries no longer offer defensive pacts, non-aggression pacts or guarantees. You can still ask them\n- Changed: an economy set to Growth brings more contracts, most of them for growth, and up to twelve at once\n- Added: a new version removes the older ones and the remains of their downloads once it has started\n## Cause\nThe Workshop read all 2,245 files of the leaders again for every look and every search. They are now read once, beside the game.\n## Still open\nThe other Reichskommissariats choose sides as before.",
+   "featured": true,
+   "caption": "The leaders of France, all of them.",
+   "version": "3.08.09"
+  },
+  {
    "id": "clean94",
    "links": [],
    "banner": "clean94.jpg",
@@ -10,7 +23,7 @@
    "title": "The old war stays in the old game",
    "summary": "A new campaign could open at DEFCON 1, with the fallout and the panic of the one before it. Version 3.08.08 starts every game clean. Four faults were reported by ?????????.",
    "body": "The list arrived on Discord, short and numbered. Point one: whoever backed the winner of a proxy war was given a defensive pact with him, and with it all his other wars. Several respectable countries found themselves at the front against Russian warlords they could not have found on a map.\n## Release notes\n- Fixed: DEFCON, world tension, the United Nations, markets and old headlines no longer carry over into a new game\n- Fixed: the stability of the provinces no longer counts the fallout of the last game\n- Fixed: the siren stops in the main menu and when a new game begins\n- Fixed: backing a side no longer brings a defensive pact. The winner signs a non-aggression pact, and the right of passage and the trade stay. Pacts of that kind in running games are changed as well\n- Fixed: the bar at the top with research, production and the armies disappeared when Window Style was changed in the settings. It now stays with both styles\n- Changed: the rain behind the desk is painted more cheaply on devices that cannot keep up. The room itself stays as sharp as before\n## Cause\nOnly loading a save cleared those systems. Starting a new game cleared six of them and forgot the rest.\n## Still open\nThe rain was measured on a computer without a graphics card. How much it helps on a real phone is for its owner to say.",
-   "featured": true,
+   "featured": false,
    "caption": "First turn, DEFCON 5.",
    "version": "3.08.08"
   },
