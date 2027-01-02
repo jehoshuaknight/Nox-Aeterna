@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.08.12, 3 January 2027
+
+```
+Black squares on the globe (reported by Stalkerz)
+- Fixed: parts of the globe stayed black, in the country selection and in a campaign. The game now looks at every square of land after painting it. An empty one is painted again by itself.
+- If a device keeps losing squares, the globe is painted in smaller and simpler steps, and as a last resort by the older painter that keeps nothing.
+- The log names the device and the lost squares, so a bug report shows what happened.
+```
+
 ## v3.08.11, 2 January 2027
 
 ```

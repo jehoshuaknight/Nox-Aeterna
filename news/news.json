@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "clean98",
+   "links": [],
+   "banner": "clean98.jpg",
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "title": "Black squares on the globe are now looked for",
+   "summary": "Stalkerz sent a picture of a planet with holes in the country selection. The game now checks the land it has painted, and paints it again where nothing arrived.",
+   "body": "The land of the globe is painted in squares and kept. Until now a square counted as finished because the order had been given. On some devices nothing came of it, and the Atlantic went missing together with both its coasts.\n## Release notes\n- Fixed: black squares on the globe disappear by themselves, in the country selection and in a campaign (Stalkerz)\n- Added: an empty square is painted again in a simpler way. If that fails as well, the globe changes to a painter that keeps nothing\n- Added: the log names the device and the square\n## Cause\nThe picture was repeated here by emptying squares on purpose. Why the device loses them is not known yet.\n## Please report\nIf a square stays black for more than a few seconds, send the file from Bug report and the name of your phone.",
+   "featured": true,
+   "caption": "The globe of the country selection, complete.",
+   "version": "3.08.12"
+  },
+  {
    "id": "clean97",
    "links": [],
    "banner": "clean97.jpg",
@@ -10,7 +23,7 @@
    "title": "The old icons, without the rough edges",
    "summary": "The signs at the bottom of the map are the familiar ones, drawn cleanly. They stay sharp on a large screen.",
    "body": "Several new sets were drawn and sent home the same evening. One was too plain, one was too polished. The old ones had done nothing wrong except being small, so they were cleaned and given their places back.\n## Release notes\n- Changed: clean versions of the icons for People, Growth, Stability, Unrest, Output, Development, Happiness and Value\n- Changed: the same for Move, Mobilize, Build, Move To, Next Turn and Armies, also in The Works\n- Changed: vassals have a shield with a crown in Economic Command",
-   "featured": true,
+   "featured": false,
    "caption": "The bottom of the map with the clean icons.",
    "version": "3.08.11"
   },
