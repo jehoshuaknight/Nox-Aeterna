@@ -6,7 +6,7 @@
    "links": [],
    "banner": "clean98.jpg",
    "category": "Fixes",
-   "date": "2027-01-02",
+   "date": "2027-01-03",
    "title": "Black squares on the globe are now looked for",
    "summary": "Stalkerz sent a picture of a planet with holes in the country selection. The game now checks the land it has painted, and paints it again where nothing arrived.",
    "body": "The land of the globe is painted in squares and kept. Until now a square counted as finished because the order had been given. On some devices nothing came of it, and the Atlantic went missing together with both its coasts.\n## Release notes\n- Fixed: black squares on the globe disappear by themselves, in the country selection and in a campaign (Stalkerz)\n- Added: an empty square is painted again in a simpler way. If that fails as well, the globe changes to a painter that keeps nothing\n- Added: the log names the device and the square\n## Cause\nThe picture was repeated here by emptying squares on purpose. Why the device loses them is not known yet.\n## Please report\nIf a square stays black for more than a few seconds, send the file from Bug report and the name of your phone.",
