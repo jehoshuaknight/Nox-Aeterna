@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.08.10, 2 January 2027
+
+```
+Freeze
+- Fixed: the game could stop answering ("OpenJDK Platform binary is not responding") when a turn was calculated while the economy window was open. The fault came with the new contracts in v3.06.00.
+- Fixed: other lists a turn can hold are protected the same way.
+```
+
 ## v3.08.09, 2 January 2027
 
 ```

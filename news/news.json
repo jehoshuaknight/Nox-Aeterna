@@ -2,6 +2,19 @@
  "format": 1,
  "articles": [
   {
+   "id": "clean96",
+   "links": [],
+   "banner": "clean95.jpg",
+   "category": "Fixes",
+   "date": "2027-01-02",
+   "title": "The turn no longer waits for the treasury",
+   "summary": "Helios could stop answering when a turn was worked out while the economy window was open. Version 3.08.10 ends that.",
+   "body": "Two offices stood at the same door. The turn held the list of contracts and waited for the picture, the picture waited for the list of contracts. Both were polite, and neither moved again. Windows finally asked whether the program should be closed.\n## Release notes\n- Fixed: the game froze for good when a turn was worked out while the economy window was open\n- Fixed: other lists that a turn can hold are protected in the same way\n## Cause\nThe work of a turn pauses for moments so that the picture stays smooth. It knew nine lists it must never hold while it pauses. The contracts came later and were not among them.\n## Good to know\nThe fault came with the new contracts in version 3.06.00. It needed the right moment, so most turns went well.",
+   "featured": true,
+   "caption": "From the last issue: the leaders of France.",
+   "version": "3.08.10"
+  },
+  {
    "id": "clean95",
    "links": [],
    "banner": "clean95.jpg",
@@ -10,7 +23,7 @@
    "title": "Two neutral neighbours stay neutral",
    "summary": "Norwegen and Niederlande no longer join the German civil war. Version 3.08.09 also turns the lists of the Workshop into galleries and cuts the country window down to a third of the screen.",
    "body": "For months both countries were set free on the day Hitler died, and were at war again by the evening. Nobody had asked them. A second treaty, written by another part of the game, had bound them to one of the four successors before the ink of the first was dry.\n## Release notes\n- Fixed: Norwegen and Niederlande take no side in the German civil war and join no alliance while it lasts. In running games they leave and make peace\n- Fixed: the country window stood to the right of its place, and its rows did not. It now begins at the edge of the screen\n- Changed: that window takes 35 percent of the width instead of 45, with larger words\n- Changed: leaders, generals, agents, countries, flags and unions are shown as pictures. The search answers with every letter\n- Added: new editors for people, countries, flags, service ribbons and unions\n- Changed: computer countries no longer offer defensive pacts, non-aggression pacts or guarantees. You can still ask them\n- Changed: an economy set to Growth brings more contracts, most of them for growth, and up to twelve at once\n- Added: a new version removes the older ones and the remains of their downloads once it has started\n## Cause\nThe Workshop read all 2,245 files of the leaders again for every look and every search. They are now read once, beside the game.\n## Still open\nThe other Reichskommissariats choose sides as before.",
-   "featured": true,
+   "featured": false,
    "caption": "The leaders of France, all of them.",
    "version": "3.08.09"
   },
